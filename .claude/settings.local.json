@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unzip -o \"terms_files-20260309T155245Z-1-001.zip\" -d .)",
+      "WebFetch(domain:briocommerce.com)",
+      "Bash(mv *.png *.jpg *.jpeg *.webp *.avif assets/images/)",
+      "Bash(mv *.css assets/css/)",
+      "Bash(mv *.js assets/js/)",
+      "Bash(mv *.svg assets/icons/)",
+      "Bash(mv src/favicon/site.webmanifest assets/icons/)",
+      "Bash(rm -rf src)"
+    ]
+  }
+}
