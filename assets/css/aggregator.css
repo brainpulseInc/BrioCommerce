@@ -257,37 +257,101 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 .thesis .container,
 .thesis__layout {
   display: grid;
-  gap: 3rem;
-  align-items: center;
+  gap: 2.75rem;
+  align-items: start;
+}
+
+.thesis__heading-break {
+  display: none;
 }
 
 @media (min-width: 61.25em) {
+  .thesis .container,
   .thesis__layout {
-    grid-template-columns: minmax(0, 42%) minmax(0, 58%);
-    gap: 4rem;
+    grid-template-columns: minmax(0, 44fr) minmax(0, 56fr);
+    gap: 68px;
+  }
+
+  .thesis__heading-break {
+    display: inline;
   }
 }
 
+.thesis__eyebrow {
+  margin: 0 0 0.9rem;
+  color: #e11d48;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .thesis__heading {
-  margin: 0 0 1.25rem;
-  color: var(--brio-navy);
-  font-size: clamp(2rem, 3vw, 2.75rem);
+  margin: 0 0 1.15rem;
+  color: #0b1633;
+  font-size: clamp(1.85rem, 2.6vw, 2.4rem);
   font-weight: 700;
+  letter-spacing: -0.025em;
   line-height: 1.15;
+  text-wrap: pretty;
 }
 
 .thesis__lead {
   margin: 0;
-  color: var(--brio-slate);
-  font-size: 1.125rem;
-  line-height: 1.75;
+  max-width: 34rem;
+  color: #475569;
+  font-size: 1.03rem;
+  line-height: 1.65;
   text-wrap: pretty;
 }
 
-.thesis__art svg {
-  display: block;
-  width: 100%;
-  height: auto;
+.thesis__stages {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #e2e8f0;
+}
+
+.thesis__stage {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+  padding: 26px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.thesis__index {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: #fff1f2;
+  color: #e11d48;
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.thesis__stage-title {
+  margin: 0.15rem 0 0.4rem;
+  color: #0b1633;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.thesis__stage-copy {
+  margin: 0;
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.6;
+  text-wrap: pretty;
 }
 
 .portfolio {
