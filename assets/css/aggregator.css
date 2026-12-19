@@ -42,7 +42,15 @@
 }
 
 .banner__description {
+  margin: 0 0 1rem;
+}
+
+.banner__track {
   margin: 0 0 1.5rem;
+  color: #1f305e;
+  font-family: Roboto, sans-serif;
+  font-size: 0.975rem;
+  line-height: 1.5;
 }
 
 .banner__actions {
@@ -82,7 +90,8 @@
 
 .hero-visual {
   position: relative;
-  width: min(100%, 32rem);
+  width: min(100%, 26rem);
+  aspect-ratio: 1;
   margin: 1.5rem auto 0;
 }
 
@@ -92,9 +101,11 @@
   }
 }
 
-.hero-visual img {
-  width: 100%;
-  height: auto;
+.hero-visual__orb {
+  position: absolute;
+  inset: 8%;
+  border-radius: 50%;
+  background: #c41e4a;
 }
 
 .hero-visual__card {
@@ -102,10 +113,8 @@
   background: #fff;
   border-radius: 1rem;
   box-shadow: 0 12px 32px rgba(31, 48, 94, 0.12);
-  padding: 1.1rem 1.2rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  padding: 1rem 1.15rem;
+  min-width: 9.75rem;
 }
 
 .hero-visual__label {
@@ -124,13 +133,14 @@
   line-height: 1.3;
 }
 
-.hero-visual__card--acquire { top: 6%; left: 0; width: 36%; min-height: 32%; }
-.hero-visual__card--scale { top: 39%; right: 0; width: 40%; min-height: 27%; }
-.hero-visual__card--exit { top: 57%; left: 2%; width: 37%; min-height: 25%; }
+.hero-visual__card--acquire { top: 10%; left: 0; }
+.hero-visual__card--scale { top: 42%; right: 0; }
+.hero-visual__card--exit { bottom: 12%; left: 8%; }
 
 @media (max-width: 30em) {
   .hero-visual__card {
-    padding: 0.75rem 0.85rem;
+    min-width: 8.5rem;
+    padding: 0.8rem 0.9rem;
   }
 
   .hero-visual__value {
@@ -165,6 +175,10 @@
   font-size: 1.0625rem;
   line-height: 1.7;
   color: #333;
+}
+
+.portfolio__lead {
+  max-width: none;
 }
 
 .thesis__heading,
