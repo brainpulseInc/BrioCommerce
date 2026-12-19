@@ -189,6 +189,66 @@ h1, h2, h3, h4, .banner__title, .section-heading, .reassurance__title {
   letter-spacing: 0.01em;
 }
 
+.brands-strip {
+  background: #fff;
+  border-bottom: 1px solid #eef2f6;
+  padding: 44px 0;
+}
+
+.brands-strip .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.brands-strip__title {
+  margin: 0;
+  color: #0f172a;
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+  text-align: center;
+  text-wrap: pretty;
+}
+
+.brands-strip__logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem 2.25rem;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.brands-strip__logos li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+.brands-strip__logos img {
+  display: block;
+  width: 148px;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+@media (min-width: 61.25em) {
+  .brands-strip__logos {
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+    gap: 2rem;
+  }
+}
+
 .thesis,
 .portfolio,
 #contact,
@@ -875,6 +935,19 @@ h1, h2, h3, h4, .banner__title, .section-heading, .reassurance__title {
 
   .banner__track {
     font-size: 0.92rem;
+  }
+
+  .brands-strip__title {
+    font-size: 1.02rem;
+    padding: 0 0.5rem;
+  }
+
+  .brands-strip__logos {
+    gap: 1.25rem 1.75rem;
+  }
+
+  .brands-strip__logos img {
+    width: 128px;
   }
 
   .thesis,
