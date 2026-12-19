@@ -72,7 +72,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 
 .page-home .header.is-scrolled {
   background: #fff;
-  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+  border-bottom: 1px solid #e2e8f0;
 }
 
 .page-home .header.is-scrolled .header__logo-light {
@@ -246,7 +246,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 #contact,
 #portfolio,
 #thesis {
-  scroll-margin-top: 5.5rem;
+  scroll-margin-top: 7rem;
 }
 
 .thesis {
