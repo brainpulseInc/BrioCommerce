@@ -1,22 +1,16 @@
 (function () {
   var header = document.querySelector(".header");
-  var sheet = document.querySelector(".sheet");
-  var thesis = document.querySelector("#thesis");
+  var hero = document.querySelector(".banner");
   var filters = document.querySelectorAll("[data-filter]");
-  var cards = document.querySelectorAll(".app-card[data-status]");
+  var showcase = document.querySelector(".showcase");
+  var exits = document.querySelector(".exits");
 
   function updateHeader() {
-    if (!header || !sheet) return;
-    var headerLine = 84;
-    var overHero = sheet.getBoundingClientRect().top > headerLine;
-    var thesisBox = thesis ? thesis.getBoundingClientRect() : null;
-    var overThesis = thesisBox && thesisBox.top <= headerLine && thesisBox.bottom > headerLine;
-    var onDark = overHero || overThesis;
-    header.classList.toggle("is-scrolled", !onDark);
-    header.classList.toggle("is-over-dark", Boolean(overThesis));
+    if (!header || !hero) return;
+    header.classList.toggle("is-scrolled", hero.getBoundingClientRect().bottom <= 72);
   }
 
-  if (header && sheet) {
+  if (header && hero) {
     updateHeader();
     window.addEventListener("scroll", updateHeader, { passive: true });
     window.addEventListener("resize", updateHeader);
@@ -30,11 +24,8 @@
         item.classList.toggle("is-active", active);
         item.setAttribute("aria-pressed", active ? "true" : "false");
       });
-      cards.forEach(function (card) {
-        var status = card.getAttribute("data-status");
-        var show = filter === "all" || status === filter;
-        card.hidden = !show;
-      });
+      if (showcase) showcase.hidden = filter === "sold";
+      if (exits) exits.hidden = filter === "active";
     });
   });
 })();
