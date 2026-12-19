@@ -569,7 +569,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .reassurance__title {
 
 .reassurance {
   padding: 88px 0;
-  background: #fff;
+  background: #0b1633;
 }
 
 .page-home .reassurance .container {
@@ -577,11 +577,15 @@ h1, h2, h3, h4, .banner__title, .section-heading, .reassurance__title {
   align-items: center;
   justify-content: space-between;
   gap: 2rem;
+  background: transparent;
+  color: #fff;
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .reassurance__title {
   margin: 0 0 0.7rem;
-  color: var(--brio-navy);
+  color: #fff;
   font-size: 2rem;
   line-height: 1.2;
 }
@@ -589,7 +593,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .reassurance__title {
 .reassurance__description {
   margin: 0;
   max-width: 46rem;
-  color: var(--brio-slate);
+  color: #cbd5e1;
   font-size: 1.05rem;
   line-height: 1.7;
   text-wrap: pretty;
@@ -598,15 +602,15 @@ h1, h2, h3, h4, .banner__title, .section-heading, .reassurance__title {
 .button--contact {
   border-radius: 999px;
   padding: 0.9rem 1.3rem;
-  background: var(--brio-navy);
-  color: #fff;
+  background: #e2e8f0;
+  color: #0b1633;
   white-space: nowrap;
 }
 
 .button--contact:hover,
 .button--contact:focus {
-  background: #162448;
-  color: #fff;
+  background: #fff;
+  color: #0b1633;
 }
 
 .footer {
