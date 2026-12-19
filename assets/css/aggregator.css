@@ -140,49 +140,8 @@
   }
 }
 
-.stats {
-  padding: 2.5rem 0 1rem;
-}
-
-.stats__grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-}
-
-@media (min-width: 61.25em) {
-  .stats__grid {
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1.25rem;
-  }
-}
-
-.stats__item {
-  background: #fbfbfb;
-  border-radius: 0.75rem;
-  padding: 1.25rem 1.15rem;
-}
-
-.stats__value {
-  margin: 0;
-  color: #1f305e;
-  font-size: 1.875rem;
-  font-weight: 700;
-  line-height: 1.2;
-}
-
-.stats__label {
-  margin: 0.4rem 0 0;
-  font-family: Roboto, sans-serif;
-  font-size: 0.9375rem;
-  line-height: 1.45;
-  color: #444;
-}
-
 .thesis,
 .portfolio,
-.track,
-.stats,
 #contact,
 #active-portfolio,
 #exited-portfolio {
@@ -190,8 +149,7 @@
 }
 
 .thesis,
-.portfolio,
-.track {
+.portfolio {
   padding: 3rem 0;
 }
 
