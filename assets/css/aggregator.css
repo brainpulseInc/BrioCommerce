@@ -170,6 +170,17 @@
   color: #333;
 }
 
+.thesis__heading,
+.thesis__lead {
+  max-width: 48rem;
+}
+
+@media (min-width: 61.25em) {
+  .thesis__lead {
+    max-width: 54rem;
+  }
+}
+
 .thesis__grid {
   display: grid;
   gap: 1.25rem;
