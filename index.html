@@ -7,253 +7,271 @@
   <meta name="description" content="Brio Commerce is a Shopify and e-commerce app aggregator. We acquire, scale, and exit software apps. Active portfolio: Market Sync and Order Merging.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&family=Roboto&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&family=Roboto&display=swap" rel="stylesheet">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.f8e871d5.png">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.0adf1e2f.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16x16.2b2924cc.png">
   <link rel="manifest" href="assets/icons/site.webmanifest">
   <link rel="mask-icon" href="assets/icons/safari-pinned-tab.a17711be.svg" color="#5bbad5">
   <meta name="msapplication-TileColor" content="#da532c">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#090E23">
   <link rel="stylesheet" href="assets/css/index.2835aec5.css">
   <link rel="stylesheet" href="assets/css/aggregator.css">
   <title>Brio Commerce — Shopify app aggregator</title>
 </head>
-<body>
+<body class="page-home">
   <header class="header">
     <div class="container">
-      <a class="header__logo" href="index.html"><img src="assets/icons/brio-logo.c2fbef54.svg" alt="Brio Commerce"></a>
+      <a class="header__logo" href="index.html">
+        <img class="header__logo-light" src="assets/icons/brio-logo-white.svg" alt="Brio Commerce">
+        <img class="header__logo-dark" src="assets/icons/brio-logo.c2fbef54.svg" alt="" aria-hidden="true">
+      </a>
       <button class="navigation__button" type="button" aria-label="Open menu">
         <span class="navigation__button-line"></span>
         <span class="navigation__button-line"></span>
         <span class="navigation__button-line"></span>
       </button>
-      <nav class="navigation" aria-label="Primary">
-        <ul class="navigation__list">
-          <li class="navigation__item"><a class="navigation__anchor" href="#thesis">Thesis</a></li>
-          <li class="navigation__item"><a class="navigation__anchor" href="#portfolio">Portfolio</a></li>
-          <li class="navigation__item"><a class="navigation__anchor" href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-      <div class="header__actions">
-        <a class="button button--tertiary" href="#contact">Talk to us</a>
+      <div class="nav-pill">
+        <nav class="navigation" aria-label="Primary">
+          <ul class="navigation__list">
+            <li class="navigation__item"><a class="navigation__anchor" href="#thesis">Thesis</a></li>
+            <li class="navigation__item"><a class="navigation__anchor" href="#portfolio">Portfolio</a></li>
+            <li class="navigation__item"><a class="navigation__anchor" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="button button--cta" href="#contact">Get in touch</a>
       </div>
     </div>
   </header>
 
   <main>
     <section class="banner">
+      <svg class="banner__waves" viewBox="0 0 1440 920" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g fill="none" stroke="#ffffff" stroke-width="1.15">
+          <path d="M-80 168C90 78 250 248 430 162C610 76 760 214 940 148C1120 82 1280 196 1520 118"/>
+          <path d="M-80 214C110 118 270 292 450 206C630 120 790 258 970 192C1150 126 1310 240 1520 164"/>
+          <path d="M-80 262C130 160 290 338 470 252C650 166 820 304 1000 238C1180 172 1340 286 1520 212"/>
+          <path d="M-80 312C150 204 310 384 490 298C670 212 850 350 1030 284C1210 218 1370 332 1520 260"/>
+          <path d="M-80 364C170 250 330 430 510 344C690 258 880 396 1060 330C1240 264 1390 378 1520 308"/>
+          <path d="M-80 418C190 298 350 478 530 392C710 306 910 444 1090 378C1270 312 1410 426 1520 358"/>
+          <path d="M-80 474C210 348 370 526 550 440C730 354 940 492 1120 426C1300 360 1430 474 1520 408"/>
+          <path d="M-80 532C230 400 390 576 570 490C750 404 970 542 1150 476C1330 410 1450 524 1520 460"/>
+          <path d="M-80 592C250 454 410 628 590 542C770 456 1000 594 1180 528C1360 462 1470 576 1520 514"/>
+          <path d="M-80 654C270 510 430 682 610 596C790 510 1030 648 1210 582C1390 516 1490 630 1520 570"/>
+          <path d="M-80 718C290 568 450 738 630 652C810 566 1060 704 1240 638C1420 572 1510 686 1520 628"/>
+          <path d="M-80 784C310 628 470 796 650 710C830 624 1090 762 1270 696C1450 630 1530 744 1520 688"/>
+        </g>
+      </svg>
       <div class="container">
         <div class="banner__content">
           <p class="banner__eyebrow">Shopify / e-commerce app aggregator</p>
-          <h1 class="banner__title">We acquire, scale, and<br>exit Shopify apps.</h1>
+          <h1 class="banner__title">
+            <span class="banner__title-desktop"><span class="banner__title-line">We acquire, scale, and</span> <br><span class="banner__title-line">exit Shopify apps<span class="banner__period">.</span></span></span>
+            <span class="banner__title-mobile">We acquire, scale,<br>and exit Shopify apps<span class="banner__period">.</span></span>
+          </h1>
           <p class="banner__description">Brio Commerce buys e-commerce software, operates and grows the products we own, and sells apps when the next owner is the right fit.</p>
           <p class="banner__track">6 Shopify apps operated · 4 completed exits · 2 active · Montreal</p>
           <div class="banner__actions">
-            <a class="button button--tertiary" href="#portfolio">View portfolio</a>
-            <a class="button button--ghost" href="#thesis">Operating thesis</a>
+            <a class="button button--glass" href="#portfolio">View portfolio <span aria-hidden="true">↓</span></a>
+            <a class="banner__textlink" href="#thesis">Operating thesis</a>
           </div>
         </div>
-        <div class="banner__image">
-          <div class="portfolio-overview">
-            <div class="portfolio-overview__glow" aria-hidden="true"></div>
-            <article class="portfolio-overview__card">
-              <header class="portfolio-overview__header">
-                <p class="portfolio-overview__eyebrow">Brio Portfolio</p>
-                <span class="portfolio-overview__pill">Shopify SaaS</span>
-              </header>
-              <ol class="portfolio-overview__lifecycle">
-                <li><span>01</span> Acquire</li>
-                <li><span>02</span> Scale</li>
-                <li><span>03</span> Exit</li>
-              </ol>
-              <ul class="portfolio-overview__apps">
-                <li>
-                  <img src="assets/images/market-sync-logo.png" alt="Market Sync logo">
-                  <span>Market Sync</span>
-                  <em class="is-active">Active</em>
-                </li>
-                <li>
-                  <img src="assets/images/apps/order-merging.jpg" alt="Order Merging logo">
-                  <span>Order Merging</span>
-                  <em class="is-active">Active</em>
-                </li>
-                <li>
-                  <img src="assets/images/apps/daily-deals.jpg" alt="Daily Deals logo">
-                  <span>Daily Deals</span>
-                  <em>Sold</em>
-                </li>
-                <li>
-                  <img src="assets/images/apps/enlistly.jpg" alt="Enlistly logo">
-                  <span>Enlistly</span>
-                  <em>Sold</em>
-                </li>
-                <li>
-                  <img src="assets/images/apps/vanga.jpg" alt="Vanga AI logo">
-                  <span>Vanga AI</span>
-                  <em>Sold</em>
-                </li>
-                <li>
-                  <img src="assets/images/apps/nospy.jpg" alt="NoSpy logo">
-                  <span>NoSpy</span>
-                  <em>Sold</em>
-                </li>
-              </ul>
+      </div>
+    </section>
+
+    <div class="sheet">
+      <section class="portfolio" id="portfolio">
+        <div class="container">
+          <div class="portfolio__header">
+            <div class="portfolio__intro">
+              <p class="section-kicker">Portfolio</p>
+              <h2 class="section-heading">Active products and completed sales, clearly marked.</h2>
+              <p class="section-lead portfolio__lead">Two active Shopify apps operated today, and four completed exits.</p>
+            </div>
+            <div class="filter-pills" role="group" aria-label="Filter portfolio">
+              <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true">All (6)</button>
+              <button class="filter-pill" type="button" data-filter="active" aria-pressed="false">Active (2)</button>
+              <button class="filter-pill" type="button" data-filter="sold" aria-pressed="false">Exited (4)</button>
+            </div>
+          </div>
+          <div class="app-grid">
+            <article class="app-card" data-status="active">
+              <div class="app-card__top">
+                <div class="app-card__identity">
+                  <img class="app-card__icon" src="assets/images/market-sync-logo.png" alt="Market Sync logo">
+                  <div>
+                    <h4 class="app-card__name">Market Sync</h4>
+                    <p class="app-card__meta">Pricing, content &amp; stock optimization</p>
+                  </div>
+                </div>
+                <span class="badge badge--active">Active</span>
+              </div>
+              <p class="app-card__copy">Market Sync helps Shopify merchants optimize pricing, content, and stock decisions with actionable catalog suggestions.</p>
+              <div class="app-card__actions">
+                <a class="button button--link" href="https://market-sync.com" target="_blank" rel="noopener noreferrer">Visit market-sync.com <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article class="app-card" data-status="active">
+              <div class="app-card__top">
+                <div class="app-card__identity">
+                  <img class="app-card__icon" src="assets/images/apps/order-merging.jpg" alt="Order Merging logo">
+                  <div>
+                    <h4 class="app-card__name">Order Merging</h4>
+                    <p class="app-card__meta">Shopify order merging</p>
+                  </div>
+                </div>
+                <span class="badge badge--active">Active</span>
+              </div>
+              <p class="app-card__copy">Order Merging combines multiple Shopify orders from the same customer into one shipment, with manual or automatic merge rules and a cleaner fulfillment workflow.</p>
+              <div class="app-card__actions">
+                <a class="button button--link" href="https://ordermerging.com" target="_blank" rel="noopener noreferrer">Visit ordermerging.com <span aria-hidden="true">→</span></a>
+                <a class="button button--link" href="https://apps.shopify.com/order-merging" target="_blank" rel="noopener noreferrer">Shopify listing <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article class="app-card app-card--sold" data-status="sold">
+              <div class="app-card__top">
+                <div class="app-card__identity">
+                  <img class="app-card__icon" src="assets/images/apps/daily-deals.jpg" alt="Daily Deals logo">
+                  <div>
+                    <h4 class="app-card__name">Daily Deals</h4>
+                    <p class="app-card__meta">Sales, promotions &amp; countdown deals</p>
+                  </div>
+                </div>
+                <span class="badge badge--sold">SOLD</span>
+              </div>
+              <p class="app-card__copy">Daily Deals helped Shopify merchants schedule sales, run deal-of-the-day offers, and use countdown timers.</p>
+              <div class="app-card__actions">
+                <a class="button button--link" href="https://apps.shopify.com/daily-deals-6" target="_blank" rel="noopener noreferrer">View current listing <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article class="app-card app-card--sold" data-status="sold">
+              <div class="app-card__top">
+                <div class="app-card__identity">
+                  <img class="app-card__icon" src="assets/images/apps/enlistly.jpg" alt="Enlistly logo">
+                  <div>
+                    <h4 class="app-card__name">Enlistly</h4>
+                    <p class="app-card__meta">Affiliate, influencer &amp; referral marketing</p>
+                  </div>
+                </div>
+                <span class="badge badge--sold">SOLD</span>
+              </div>
+              <p class="app-card__copy">Enlistly gave merchants affiliate links, influencer codes, referral tracking, and commission payouts.</p>
+              <div class="app-card__actions">
+                <a class="button button--link" href="https://apps.shopify.com/enlistly" target="_blank" rel="noopener noreferrer">View current listing <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article class="app-card app-card--sold" data-status="sold">
+              <div class="app-card__top">
+                <div class="app-card__identity">
+                  <img class="app-card__icon" src="assets/images/apps/vanga.jpg" alt="Vanga AI logo">
+                  <div>
+                    <h4 class="app-card__name">Vanga AI</h4>
+                    <p class="app-card__meta">AI upsells, cart offers &amp; post-purchase</p>
+                  </div>
+                </div>
+                <span class="badge badge--sold">SOLD</span>
+              </div>
+              <p class="app-card__copy">Vanga AI automated one-click upsells, cart boosts, and post-purchase offers for Shopify stores.</p>
+              <div class="app-card__actions">
+                <a class="button button--link" href="https://apps.shopify.com/upsellin" target="_blank" rel="noopener noreferrer">View current listing <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article class="app-card app-card--sold" data-status="sold">
+              <div class="app-card__top">
+                <div class="app-card__identity">
+                  <img class="app-card__icon" src="assets/images/apps/nospy.jpg" alt="NoSpy logo">
+                  <div>
+                    <h4 class="app-card__name">NoSpy</h4>
+                    <p class="app-card__meta">Store protection, bots &amp; spy blocking</p>
+                  </div>
+                </div>
+                <span class="badge badge--sold">SOLD</span>
+              </div>
+              <p class="app-card__copy">NoSpy protected Shopify stores from spy extensions, unwanted bots, and content scraping.</p>
+              <div class="app-card__actions">
+                <a class="button button--link" href="https://apps.shopify.com/no-spy" target="_blank" rel="noopener noreferrer">View current listing <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+          <p class="sold-note">Sold apps remain listed here as part of Brio Commerce’s track record. Current product support belongs to the apps’ present owners.</p>
+        </div>
+      </section>
+
+      <section class="thesis" id="thesis">
+        <div class="container">
+          <div class="thesis__intro">
+            <div>
+              <p class="section-kicker">Thesis</p>
+              <h2 class="section-heading thesis__heading">An operator for Shopify software,<br>from purchase through exit.</h2>
+              <p class="section-lead thesis__lead">Brio Commerce is an app aggregator. We acquire e-commerce apps, operate them as live products, and exit when the next owner is the right fit.</p>
+            </div>
+            <svg class="thesis__halftone" viewBox="0 0 220 220" aria-hidden="true">
+              <defs>
+                <linearGradient id="halftoneFade" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#C81E46"/>
+                  <stop offset="55%" stop-color="#9F1239"/>
+                  <stop offset="100%" stop-color="#0F1F44"/>
+                </linearGradient>
+              </defs>
+              <g fill="url(#halftoneFade)">
+                <circle cx="18" cy="18" r="7.2"/><circle cx="42" cy="18" r="6.6"/><circle cx="66" cy="18" r="6"/><circle cx="90" cy="18" r="5.3"/><circle cx="114" cy="18" r="4.6"/><circle cx="138" cy="18" r="3.8"/><circle cx="162" cy="18" r="3"/><circle cx="186" cy="18" r="2.2"/><circle cx="210" cy="18" r="1.4"/>
+                <circle cx="18" cy="42" r="6.8"/><circle cx="42" cy="42" r="6.3"/><circle cx="66" cy="42" r="5.7"/><circle cx="90" cy="42" r="5.1"/><circle cx="114" cy="42" r="4.4"/><circle cx="138" cy="42" r="3.6"/><circle cx="162" cy="42" r="2.8"/><circle cx="186" cy="42" r="2"/><circle cx="210" cy="42" r="1.2"/>
+                <circle cx="18" cy="66" r="6.3"/><circle cx="42" cy="66" r="5.9"/><circle cx="66" cy="66" r="5.4"/><circle cx="90" cy="66" r="4.8"/><circle cx="114" cy="66" r="4.1"/><circle cx="138" cy="66" r="3.4"/><circle cx="162" cy="66" r="2.6"/><circle cx="186" cy="66" r="1.8"/><circle cx="210" cy="66" r="1.1"/>
+                <circle cx="18" cy="90" r="5.7"/><circle cx="42" cy="90" r="5.4"/><circle cx="66" cy="90" r="5"/><circle cx="90" cy="90" r="4.4"/><circle cx="114" cy="90" r="3.8"/><circle cx="138" cy="90" r="3.1"/><circle cx="162" cy="90" r="2.4"/><circle cx="186" cy="90" r="1.6"/><circle cx="210" cy="90" r="1"/>
+                <circle cx="18" cy="114" r="5"/><circle cx="42" cy="114" r="4.8"/><circle cx="66" cy="114" r="4.4"/><circle cx="90" cy="114" r="4"/><circle cx="114" cy="114" r="3.4"/><circle cx="138" cy="114" r="2.8"/><circle cx="162" cy="114" r="2.1"/><circle cx="186" cy="114" r="1.4"/><circle cx="210" cy="114" r="0.9"/>
+                <circle cx="18" cy="138" r="4.3"/><circle cx="42" cy="138" r="4.1"/><circle cx="66" cy="138" r="3.8"/><circle cx="90" cy="138" r="3.4"/><circle cx="114" cy="138" r="2.9"/><circle cx="138" cy="138" r="2.4"/><circle cx="162" cy="138" r="1.8"/><circle cx="186" cy="138" r="1.2"/><circle cx="210" cy="138" r="0.8"/>
+                <circle cx="18" cy="162" r="3.5"/><circle cx="42" cy="162" r="3.4"/><circle cx="66" cy="162" r="3.1"/><circle cx="90" cy="162" r="2.8"/><circle cx="114" cy="162" r="2.4"/><circle cx="138" cy="162" r="1.9"/><circle cx="162" cy="162" r="1.4"/><circle cx="186" cy="162" r="1"/><circle cx="210" cy="162" r="0.6"/>
+                <circle cx="18" cy="186" r="2.7"/><circle cx="42" cy="186" r="2.6"/><circle cx="66" cy="186" r="2.4"/><circle cx="90" cy="186" r="2.1"/><circle cx="114" cy="186" r="1.8"/><circle cx="138" cy="186" r="1.4"/><circle cx="162" cy="186" r="1.1"/><circle cx="186" cy="186" r="0.7"/><circle cx="210" cy="186" r="0.5"/>
+                <circle cx="18" cy="210" r="1.8"/><circle cx="42" cy="210" r="1.7"/><circle cx="66" cy="210" r="1.6"/><circle cx="90" cy="210" r="1.4"/><circle cx="114" cy="210" r="1.2"/><circle cx="138" cy="210" r="0.9"/><circle cx="162" cy="210" r="0.7"/><circle cx="186" cy="210" r="0.5"/><circle cx="210" cy="210" r="0.4"/>
+              </g>
+            </svg>
+          </div>
+          <div class="thesis__grid">
+            <article class="thesis__card">
+              <span class="thesis__step">01</span>
+              <h3>Acquire</h3>
+              <p>Disciplined acquisition of Shopify apps with real merchant demand, clear utility, and clean handover potential.</p>
+            </article>
+            <article class="thesis__card">
+              <span class="thesis__step">02</span>
+              <h3>Scale</h3>
+              <p>Hands-on post-acquisition execution across product improvements, customer support, and reliable daily operations.</p>
+            </article>
+            <article class="thesis__card">
+              <span class="thesis__step">03</span>
+              <h3>Exit</h3>
+              <p>Structured transitions to the right next owner — proven across four exits, with Market Sync and Order Merging active.</p>
             </article>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="thesis bg-lightgrey" id="thesis">
-      <div class="container">
-        <p class="section-kicker">Thesis</p>
-        <h2 class="section-heading thesis__heading">An operator for Shopify software,<br>from purchase through exit.</h2>
-        <p class="section-lead thesis__lead">Brio Commerce is an app aggregator. We acquire e-commerce apps, operate them as live products, and exit when the next owner is the right fit.</p>
-        <div class="thesis__grid">
-          <article class="thesis__card">
-            <span class="thesis__step">01</span>
-            <h3>Acquire</h3>
-            <p>Disciplined acquisition of Shopify apps with real merchant demand, clear utility, and clean handover potential.</p>
-          </article>
-          <article class="thesis__card">
-            <span class="thesis__step">02</span>
-            <h3>Scale</h3>
-            <p>Hands-on post-acquisition execution across product improvements, customer support, and reliable daily operations.</p>
-          </article>
-          <article class="thesis__card">
-            <span class="thesis__step">03</span>
-            <h3>Exit</h3>
-            <p>Structured transitions to the right next owner — proven across four exits, with Market Sync and Order Merging active.</p>
-          </article>
+      <section class="reassurance" id="contact">
+        <div class="container">
+          <svg class="reassurance__waves" viewBox="0 0 1200 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="none" stroke="#ffffff" stroke-width="1.1">
+              <path d="M-40 48C140 8 280 92 460 46C640 0 780 88 960 42C1140 -4 1220 70 1280 38"/>
+              <path d="M-40 92C150 48 300 136 480 90C660 44 810 132 990 86C1170 40 1240 114 1280 82"/>
+              <path d="M-40 138C160 90 320 180 500 134C680 88 840 176 1020 130C1200 84 1260 158 1280 128"/>
+              <path d="M-40 186C170 134 340 226 520 180C700 134 870 222 1050 176C1230 130 1280 204 1280 176"/>
+              <path d="M-40 234C180 178 360 272 540 226C720 180 900 268 1080 222C1260 176 1300 250 1280 224"/>
+            </g>
+          </svg>
+          <div class="reassurance__left">
+            <h2 class="reassurance__title">Acquisitions, partnerships, or operator inquiries</h2>
+            <p class="reassurance__description">Interested in discussing a Shopify app acquisition, partnership, or our operating track record? Reach out directly.</p>
+          </div>
+          <div class="reassurance__right">
+            <a class="button button--cta" onclick="Beacon('open');" href="#0">Get in touch</a>
+          </div>
         </div>
-      </div>
-    </section>
-
-    <section class="portfolio" id="portfolio">
-      <div class="container">
-        <p class="section-kicker">Portfolio</p>
-        <h2 class="section-heading">Active products and completed sales, clearly marked.</h2>
-        <p class="section-lead portfolio__lead">Two active Shopify apps operated today, and four completed exits.</p>
-        <div class="app-grid">
-          <article class="app-card">
-            <div class="app-card__top">
-              <div class="app-card__identity">
-                <img class="app-card__icon" src="assets/images/market-sync-logo.png" alt="Market Sync logo">
-                <div>
-                  <h4 class="app-card__name">Market Sync</h4>
-                  <p class="app-card__meta">Pricing, content &amp; stock optimization</p>
-                </div>
-              </div>
-              <span class="badge badge--active">Active</span>
-            </div>
-            <p class="app-card__copy">Market Sync helps Shopify merchants optimize pricing, content, and stock decisions with actionable catalog suggestions.</p>
-            <div class="app-card__actions">
-              <a class="button button--link" href="https://market-sync.com" target="_blank" rel="noopener noreferrer">Visit market-sync.com <span class="icon icon--arrow-right"></span></a>
-            </div>
-          </article>
-
-          <article class="app-card">
-            <div class="app-card__top">
-              <div class="app-card__identity">
-                <img class="app-card__icon" src="assets/images/apps/order-merging.jpg" alt="Order Merging logo">
-                <div>
-                  <h4 class="app-card__name">Order Merging</h4>
-                  <p class="app-card__meta">Shopify order merging</p>
-                </div>
-              </div>
-              <span class="badge badge--active">Active</span>
-            </div>
-            <p class="app-card__copy">Order Merging combines multiple Shopify orders from the same customer into one shipment, with manual or automatic merge rules and a cleaner fulfillment workflow.</p>
-            <div class="app-card__actions">
-              <a class="button button--link" href="https://ordermerging.com" target="_blank" rel="noopener noreferrer">Visit ordermerging.com <span class="icon icon--arrow-right"></span></a>
-              <a class="button button--link" href="https://apps.shopify.com/order-merging" target="_blank" rel="noopener noreferrer">Shopify listing <span class="icon icon--arrow-right"></span></a>
-            </div>
-          </article>
-
-          <article class="app-card app-card--sold">
-            <div class="app-card__top">
-              <div class="app-card__identity">
-                <img class="app-card__icon" src="assets/images/apps/daily-deals.jpg" alt="Daily Deals logo">
-                <div>
-                  <h4 class="app-card__name">Daily Deals</h4>
-                  <p class="app-card__meta">Sales, promotions &amp; countdown deals</p>
-                </div>
-              </div>
-              <span class="badge badge--sold">SOLD</span>
-            </div>
-            <p class="app-card__copy">Daily Deals helped Shopify merchants schedule sales, run deal-of-the-day offers, and use countdown timers.</p>
-            <div class="app-card__actions">
-              <a class="button button--link" href="https://apps.shopify.com/daily-deals-6" target="_blank" rel="noopener noreferrer">View current listing <span class="icon icon--arrow-right"></span></a>
-            </div>
-          </article>
-
-          <article class="app-card app-card--sold">
-            <div class="app-card__top">
-              <div class="app-card__identity">
-                <img class="app-card__icon" src="assets/images/apps/enlistly.jpg" alt="Enlistly logo">
-                <div>
-                  <h4 class="app-card__name">Enlistly</h4>
-                  <p class="app-card__meta">Affiliate, influencer &amp; referral marketing</p>
-                </div>
-              </div>
-              <span class="badge badge--sold">SOLD</span>
-            </div>
-            <p class="app-card__copy">Enlistly gave merchants affiliate links, influencer codes, referral tracking, and commission payouts.</p>
-            <div class="app-card__actions">
-              <a class="button button--link" href="https://apps.shopify.com/enlistly" target="_blank" rel="noopener noreferrer">View current listing <span class="icon icon--arrow-right"></span></a>
-            </div>
-          </article>
-
-          <article class="app-card app-card--sold">
-            <div class="app-card__top">
-              <div class="app-card__identity">
-                <img class="app-card__icon" src="assets/images/apps/vanga.jpg" alt="Vanga AI logo">
-                <div>
-                  <h4 class="app-card__name">Vanga AI</h4>
-                  <p class="app-card__meta">AI upsells, cart offers &amp; post-purchase</p>
-                </div>
-              </div>
-              <span class="badge badge--sold">SOLD</span>
-            </div>
-            <p class="app-card__copy">Vanga AI automated one-click upsells, cart boosts, and post-purchase offers for Shopify stores.</p>
-            <div class="app-card__actions">
-              <a class="button button--link" href="https://apps.shopify.com/upsellin" target="_blank" rel="noopener noreferrer">View current listing <span class="icon icon--arrow-right"></span></a>
-            </div>
-          </article>
-
-          <article class="app-card app-card--sold">
-            <div class="app-card__top">
-              <div class="app-card__identity">
-                <img class="app-card__icon" src="assets/images/apps/nospy.jpg" alt="NoSpy logo">
-                <div>
-                  <h4 class="app-card__name">NoSpy</h4>
-                  <p class="app-card__meta">Store protection, bots &amp; spy blocking</p>
-                </div>
-              </div>
-              <span class="badge badge--sold">SOLD</span>
-            </div>
-            <p class="app-card__copy">NoSpy protected Shopify stores from spy extensions, unwanted bots, and content scraping.</p>
-            <div class="app-card__actions">
-              <a class="button button--link" href="https://apps.shopify.com/no-spy" target="_blank" rel="noopener noreferrer">View current listing <span class="icon icon--arrow-right"></span></a>
-            </div>
-          </article>
-        </div>
-        <p class="sold-note">Sold apps remain listed here as part of Brio Commerce’s track record. Current product support belongs to the apps’ present owners.</p>
-      </div>
-    </section>
-
-    <section class="reassurance" id="contact">
-      <div class="container">
-        <div class="reassurance__left">
-          <h2 class="reassurance__title">Acquisitions, partnerships, or operator inquiries</h2>
-          <p class="reassurance__description">Interested in discussing a Shopify app acquisition, partnership, or our operating track record? Reach out directly.</p>
-        </div>
-        <div class="reassurance__right">
-          <a class="button button--tertiary" onclick="Beacon('open');" href="#0">Get in touch</a>
-        </div>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
 
   <footer class="footer">
@@ -298,6 +316,7 @@
   </footer>
 
   <script src="assets/js/index.ec084454.js"></script>
+  <script src="assets/js/aggregator.js"></script>
   <script type="text/javascript">!function(e,t,n){function a(){var e=t.getElementsByTagName("script")[0],n=t.createElement("script");n.type="text/javascript",n.async=!0,n.src="https://beacon-v2.helpscout.net",e.parentNode.insertBefore(n,e)}if(e.Beacon=n=function(t,n,a){e.Beacon.readyQueue.push({method:t,options:n,data:a})},n.readyQueue=[],"complete"===t.readyState)return a();e.attachEvent?e.attachEvent("onload",a):e.addEventListener("load",a,!1)}(window,document,window.Beacon||function(){});</script>
   <script type="text/javascript">window.Beacon('init', '0331fcef-596f-4c9b-ab0f-468a73f229ef')</script>
 </body>
