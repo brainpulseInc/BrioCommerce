@@ -143,8 +143,7 @@
 .thesis,
 .portfolio,
 #contact,
-#active-portfolio,
-#exited-portfolio {
+#portfolio {
   scroll-margin-top: 5.5rem;
 }
 
@@ -256,11 +255,7 @@
 }
 
 @media (min-width: 46.25em) {
-  .app-grid--active {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .app-grid--sold {
+  .app-grid {
     grid-template-columns: 1fr 1fr;
   }
 }
@@ -352,73 +347,6 @@
 .badge--active {
   background: #e8f6ee;
   color: #0f7a3a;
-}
-
-.featured-image__logo {
-  max-height: 2.75rem;
-  width: auto;
-  margin-bottom: 1rem;
-}
-
-.featured-image__logo--icon {
-  width: 3.5rem;
-  height: 3.5rem;
-  border-radius: 0.9rem;
-}
-
-.featured-image__status {
-  margin-bottom: 0.85rem;
-}
-
-.mock-panel {
-  width: min(100%, 28rem);
-  margin: 0 auto;
-  padding: 1.25rem;
-  border: 2px solid #f2163e;
-  border-radius: 1rem;
-  background: #fff;
-}
-
-.mock-panel__title {
-  margin: 0 0 1rem;
-  font-size: 1.05rem;
-  font-weight: 700;
-}
-
-.mock-row {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.85rem 0;
-  border-top: 1px solid #f0f0f0;
-  font-family: Roboto, sans-serif;
-}
-
-.mock-row:first-of-type {
-  border-top: 0;
-  padding-top: 0;
-}
-
-.mock-row strong {
-  display: block;
-  font-family: Poppins, sans-serif;
-  font-size: 0.95rem;
-}
-
-.mock-row span {
-  color: #666;
-  font-size: 0.875rem;
-}
-
-.mock-chip {
-  align-self: center;
-  padding: 0.3rem 0.65rem;
-  border-radius: 999px;
-  background: #f4f6fb;
-  color: #1f305e;
-  font-size: 0.75rem;
-  font-weight: 600;
-  white-space: nowrap;
 }
 
 .sold-note {
