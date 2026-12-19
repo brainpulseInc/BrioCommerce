@@ -168,7 +168,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 
 .banner__title {
   max-width: 860px;
-  margin: 0 auto 1.5rem;
+  margin: 0 auto;
   color: #fff;
   font-size: clamp(2.15rem, 4.4vw, 3.55rem);
   font-weight: 650;
@@ -179,14 +179,6 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 
 .banner__accent {
   color: var(--brio-rose);
-}
-
-.banner__track {
-  margin: 0;
-  color: var(--brio-muted);
-  font-size: 1.02rem;
-  font-weight: 500;
-  letter-spacing: 0.01em;
 }
 
 .brands-strip {
@@ -864,7 +856,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 
 .merchant-reviews__lead {
   margin: 0;
-  max-width: 38rem;
+  max-width: 46rem;
   color: var(--brio-slate);
   font-size: 1.05rem;
   line-height: 1.7;
@@ -1090,10 +1082,6 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 
   .banner__title {
     font-size: 2.05rem;
-  }
-
-  .banner__track {
-    font-size: 0.92rem;
   }
 
   .brands-strip__title {
