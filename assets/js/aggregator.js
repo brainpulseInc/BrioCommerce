@@ -2,8 +2,8 @@
   var header = document.querySelector(".header");
   var hero = document.querySelector(".banner");
   var filters = document.querySelectorAll("[data-filter]");
-  var showcase = document.querySelector(".showcase");
-  var exits = document.querySelector(".exits");
+  var cards = document.querySelectorAll(".showcase-card[data-status]");
+  var soldNote = document.querySelector(".sold-note");
 
   function updateHeader() {
     if (!header || !hero) return;
@@ -24,8 +24,11 @@
         item.classList.toggle("is-active", active);
         item.setAttribute("aria-pressed", active ? "true" : "false");
       });
-      if (showcase) showcase.hidden = filter === "sold";
-      if (exits) exits.hidden = filter === "active";
+      cards.forEach(function (card) {
+        var status = card.getAttribute("data-status");
+        card.hidden = filter !== "all" && status !== filter;
+      });
+      if (soldNote) soldNote.hidden = filter === "active";
     });
   });
 })();

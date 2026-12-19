@@ -303,8 +303,8 @@ h1, h2, h3, h4, .banner__title, .section-heading, .reassurance__title {
   gap: 1.5rem;
 }
 
-.showcase[hidden],
-.exits[hidden] {
+.showcase-card[hidden],
+.sold-note[hidden] {
   display: none;
 }
 
@@ -417,6 +417,22 @@ h1, h2, h3, h4, .banner__title, .section-heading, .reassurance__title {
   background: #fef3c7;
 }
 
+.showcase-card__visual--lavender {
+  background: #ede9fe;
+}
+
+.showcase-card__visual--mint {
+  background: #e2f5ec;
+}
+
+.showcase-card__visual--blush {
+  background: #ffe4e8;
+}
+
+.showcase-card__visual--sky {
+  background: #e0f2fe;
+}
+
 .ui-card {
   padding: 1.1rem 1.15rem;
   border-radius: 14px;
@@ -484,6 +500,20 @@ h1, h2, h3, h4, .banner__title, .section-heading, .reassurance__title {
   height: 1rem;
   border-radius: 50%;
   background: #fff;
+}
+
+.ui-toggle__switch--sky {
+  background: #0ea5e9;
+}
+
+.ui-status {
+  display: inline-flex;
+  padding: 0.38rem 0.7rem;
+  border-radius: 999px;
+  background: #f8fafc;
+  color: #0b1633;
+  font-size: 0.84rem;
+  font-weight: 600;
 }
 
 .badge {
