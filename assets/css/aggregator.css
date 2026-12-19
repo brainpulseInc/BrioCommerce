@@ -561,7 +561,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .app-card__name, .thesis__card
 
 @media (min-width: 61.25em) {
   .thesis__lead {
-    max-width: 54rem;
+    max-width: 50.5rem;
   }
 }
 
@@ -691,9 +691,13 @@ h1, h2, h3, h4, .banner__title, .section-heading, .app-card__name, .thesis__card
   display: none;
 }
 
+.nowrap {
+  white-space: nowrap;
+}
+
 .footer__note {
   margin: 0.75rem 0 0;
-  max-width: 16rem;
+  max-width: 20.5rem;
   color: var(--brio-muted);
   font-size: 0.875rem;
   line-height: 1.5;
