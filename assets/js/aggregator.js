@@ -1,12 +1,19 @@
 (function () {
   var header = document.querySelector(".header");
   var sheet = document.querySelector(".sheet");
+  var thesis = document.querySelector("#thesis");
   var filters = document.querySelectorAll("[data-filter]");
   var cards = document.querySelectorAll(".app-card[data-status]");
 
   function updateHeader() {
     if (!header || !sheet) return;
-    header.classList.toggle("is-scrolled", sheet.getBoundingClientRect().top <= 84);
+    var headerLine = 84;
+    var overHero = sheet.getBoundingClientRect().top > headerLine;
+    var thesisBox = thesis ? thesis.getBoundingClientRect() : null;
+    var overThesis = thesisBox && thesisBox.top <= headerLine && thesisBox.bottom > headerLine;
+    var onDark = overHero || overThesis;
+    header.classList.toggle("is-scrolled", !onDark);
+    header.classList.toggle("is-over-dark", Boolean(overThesis));
   }
 
   if (header && sheet) {
