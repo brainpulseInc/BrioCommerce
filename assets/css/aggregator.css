@@ -573,13 +573,6 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   text-wrap: pretty;
 }
 
-.showcase-card__actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 1rem;
-}
-
 .button--pill {
   border-radius: 999px;
   padding: 0.82rem 1.2rem;
@@ -593,24 +586,6 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 .button--pill:focus {
   background: #162448;
   color: #fff;
-}
-
-.button--pill-quiet {
-  background: #fff;
-  color: var(--brio-navy);
-  border: 1px solid rgba(15, 23, 42, 0.12);
-}
-
-.button--pill-quiet:hover,
-.button--pill-quiet:focus {
-  background: var(--brio-navy);
-  color: #fff;
-}
-
-.text-link {
-  color: var(--brio-navy);
-  font-weight: 600;
-  text-decoration: none;
 }
 
 .showcase-card__visual {
@@ -638,155 +613,6 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   object-fit: contain;
 }
 
-.ui-stage {
-  position: relative;
-  min-height: 0;
-  padding: 0.35rem 0.15rem 0.6rem;
-  overflow: visible;
-}
-
-.ui-window {
-  position: relative;
-  z-index: 1;
-  padding: 0.9rem;
-  border: 1px solid #e2e8f0;
-  border-radius: 16px;
-  background: #fff;
-  box-shadow: 0 12px 32px rgba(11, 22, 51, 0.08);
-}
-
-.ui-window__bar {
-  display: flex;
-  align-items: center;
-  gap: 0.35rem;
-  margin-bottom: 0.85rem;
-  color: #0b1633;
-  font-size: 0.82rem;
-}
-
-.ui-window__bar span {
-  width: 0.55rem;
-  height: 0.55rem;
-  border-radius: 50%;
-  background: #cbd5e1;
-}
-
-.ui-window__bar span:nth-child(3) {
-  background: #e11d48;
-}
-
-.ui-window__bar strong {
-  margin-left: 0.35rem;
-  font-weight: 700;
-}
-
-.ui-sku,
-.ui-order,
-.ui-rule {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.7rem;
-  padding: 0.7rem 0;
-  border-top: 1px solid #eef2f7;
-}
-
-.ui-sku b,
-.ui-order b,
-.ui-rule span {
-  display: block;
-  color: #0b1633;
-  font-size: 0.9rem;
-}
-
-.ui-sku small,
-.ui-order span {
-  color: #64748b;
-  font-size: 0.78rem;
-}
-
-.ui-pill {
-  flex-shrink: 0;
-  padding: 0.28rem 0.55rem;
-  border-radius: 999px;
-  font-size: 0.72rem;
-  font-style: normal;
-  font-weight: 700;
-  white-space: nowrap;
-}
-
-.ui-pill--price {
-  background: #fff1f2;
-  color: #be123c;
-}
-
-.ui-pill--ok {
-  background: #ecfdf5;
-  color: #047857;
-}
-
-.ui-pill--warn {
-  background: #fffbeb;
-  color: #b45309;
-}
-
-.ui-merge {
-  margin-top: 0.7rem;
-  padding: 0.75rem 0.85rem;
-  border-radius: 12px;
-  background: #0b1633;
-  color: #fff;
-  font-size: 0.86rem;
-  font-weight: 700;
-}
-
-.ui-rule i {
-  flex-shrink: 0;
-}
-
-.ui-float {
-  position: relative;
-  z-index: 2;
-  width: min(100%, 17.5rem);
-  margin: -1.1rem 0 0 auto;
-  padding: 0.9rem 1rem;
-  border: 1px solid #e2e8f0;
-  border-radius: 14px;
-  background: #fff;
-  box-shadow: 0 12px 32px rgba(11, 22, 51, 0.08);
-}
-
-.ui-float__btn {
-  display: inline-flex;
-  margin-bottom: 0.45rem;
-  padding: 0.55rem 0.85rem;
-  border-radius: 999px;
-  background: #c81e46;
-  color: #fff;
-  font-size: 0.82rem;
-  font-weight: 700;
-}
-
-.ui-float__meta,
-.ui-float__note,
-.ui-float--alert span {
-  display: block;
-  color: #475569;
-  font-size: 0.78rem;
-  line-height: 1.4;
-}
-
-.ui-float--alert b {
-  display: block;
-  margin-bottom: 0.25rem;
-  color: #0b1633;
-  font-size: 0.92rem;
-}
-
-.ui-float .ui-toggle {
-  margin-bottom: 0.4rem;
-}
-
 .showcase-card__visual--navy,
 .showcase-card__visual--sand,
 .showcase-card__visual--lavender,
@@ -796,87 +622,190 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   background: transparent;
 }
 
-.ui-card {
-  padding: 1.1rem 1.15rem;
-  border-radius: 14px;
+.mock {
+  --mock-burgundy: #bc2649;
+  --mock-steel: #a1b6d1;
+  position: relative;
+  display: block;
+  min-height: 0;
+  padding: 0.2rem 0.35rem 0.15rem;
+  overflow: visible;
+}
+
+.mock-card {
+  position: relative;
+  z-index: 1;
+  padding: 1.2rem 1.25rem 1.25rem;
+  border: 2px solid var(--mock-burgundy);
+  border-radius: 12px;
   background: #fff;
-  box-shadow: 0 10px 24px rgba(11, 22, 51, 0.08);
+  box-shadow: 0 10px 28px rgba(90, 104, 122, 0.12);
 }
 
-.ui-card--offset {
-  margin-left: 1.5rem;
-}
-
-.ui-card__label {
-  margin: 0 0 0.75rem;
-  color: #64748b;
+.mock-kicker {
+  margin: 0 0 0.35rem;
+  color: #94a3b8;
   font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
-.ui-chip {
-  display: inline-flex;
-  margin: 0 0.4rem 0.4rem 0;
-  padding: 0.42rem 0.75rem;
-  border-radius: 999px;
-  background: #eef2ff;
-  color: #1e3a5f;
-  font-size: 0.88rem;
-  font-weight: 600;
+.mock-title {
+  margin: 0 0 0.8rem;
+  color: var(--mock-burgundy);
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
 }
 
-.ui-card__text,
-.ui-card__merge {
-  margin: 0;
-  color: var(--brio-navy);
-  font-size: 0.98rem;
-  font-weight: 600;
-  line-height: 1.45;
-}
-
-.ui-toggle {
+.mock-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 0.7rem;
-  color: var(--brio-navy);
-  font-weight: 600;
+  gap: 0.75rem;
+  padding: 0.62rem 0;
+  border-top: 1px solid #eef2f7;
 }
 
-.ui-toggle__switch {
-  position: relative;
-  width: 2.4rem;
-  height: 1.35rem;
+.mock-row b {
+  display: block;
+  color: #0b1633;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.mock-row small {
+  display: block;
+  margin-top: 0.15rem;
+  color: #64748b;
+  font-size: 0.78rem;
+  line-height: 1.35;
+}
+
+.mock-chip {
+  flex-shrink: 0;
+  padding: 0.28rem 0.58rem;
   border-radius: 999px;
-  background: #f59e0b;
+  background: #fdecef;
+  color: var(--mock-burgundy);
+  font-size: 0.74rem;
+  font-style: normal;
+  font-weight: 700;
+  white-space: nowrap;
 }
 
-.ui-toggle__switch::after {
+.mock-chip--quiet {
+  background: #f4f7fb;
+  color: #475569;
+}
+
+.mock-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.65rem;
+  margin-top: 0.85rem;
+}
+
+.mock-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.35rem;
+  padding: 0.55rem 1.05rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--mock-burgundy);
+  color: #fff;
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.mock-btn--ghost {
+  background: #fff;
+  color: var(--mock-burgundy);
+  box-shadow: inset 0 0 0 1.5px var(--mock-burgundy);
+}
+
+.mock-merge {
+  margin-top: 0.85rem;
+  padding: 0.78rem 0.9rem;
+  border-radius: 12px;
+  background: var(--mock-burgundy);
+  color: #fff;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.mock-switch {
+  position: relative;
+  flex-shrink: 0;
+  width: 2.45rem;
+  height: 1.38rem;
+  border-radius: 999px;
+  background: var(--mock-burgundy);
+}
+
+.mock-switch::after {
   content: "";
   position: absolute;
   top: 0.18rem;
   right: 0.18rem;
-  width: 1rem;
-  height: 1rem;
+  width: 1.02rem;
+  height: 1.02rem;
   border-radius: 50%;
   background: #fff;
 }
 
-.ui-toggle__switch--sky {
-  background: #0ea5e9;
+.mock-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  color: #0b1633;
+  font-weight: 700;
 }
 
-.ui-status {
-  display: inline-flex;
-  padding: 0.38rem 0.7rem;
-  border-radius: 999px;
-  background: #f8fafc;
+.mock-float {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 17.25rem);
+  margin: -1.55rem 0.15rem 0 auto;
+  padding: 1.05rem 1.1rem 1.15rem;
+  border-radius: 14px;
+  background: var(--mock-steel);
+  box-shadow: 0 14px 28px rgba(90, 104, 122, 0.28);
+}
+
+.mock-float b {
+  display: block;
+  margin-bottom: 0.3rem;
   color: #0b1633;
-  font-size: 0.84rem;
-  font-weight: 600;
+  font-size: 0.98rem;
+  font-weight: 800;
+}
+
+.mock-float span:not(.mock-btn) {
+  display: block;
+  margin-bottom: 0.85rem;
+  color: #1e293b;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.mock-float .mock-btn {
+  width: 100%;
+}
+
+.mock-float .mock-toggle {
+  margin-bottom: 0.45rem;
+}
+
+.mock-float .mock-toggle + span {
+  margin-bottom: 0.9rem;
 }
 
 .badge {
@@ -1659,16 +1588,11 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
     order: 2;
   }
 
-  .ui-card--offset {
-    margin-left: 0;
+  .mock-row {
+    align-items: flex-start;
   }
 
-  .ui-sku,
-  .ui-rule {
-    flex-wrap: wrap;
-  }
-
-  .ui-float {
+  .mock-float {
     width: 100%;
     margin-left: 0;
   }
