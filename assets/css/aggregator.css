@@ -338,6 +338,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 #portfolio-preview,
 #different,
 #criteria,
+#how-we-operate,
 #market-sync,
 #order-merging,
 #nospy,
@@ -963,7 +964,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 
 .merchant-reviews {
   padding: 88px 0;
-  background: #fff;
+  background: #fff8f1;
 }
 
 .merchant-reviews .container {
@@ -1222,6 +1223,146 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 .different {
   padding: 88px 0;
   background: #fff;
+}
+
+.operate {
+  padding: 88px 0;
+  background: #fff;
+}
+
+.operate .container {
+  display: block;
+  max-width: 1160px;
+}
+
+.operate-bento {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid #e5e7eb;
+  border-left: 1px solid #e5e7eb;
+}
+
+.operate-cell {
+  min-height: 100%;
+  padding: 36px 32px;
+  border-right: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+  background: #fff;
+}
+
+.operate-cell--title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background-color: #f7f8fa;
+  background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+.operate-eyebrow {
+  margin: 0 0 1.15rem;
+  color: #475569;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.operate-title {
+  margin: 0;
+  color: #0b1633;
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 2.4vw, 2.35rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+}
+
+.operate-cta {
+  display: inline-flex;
+  align-items: center;
+  margin-top: auto;
+  padding: 0.72rem 1.05rem;
+  border: 1px solid #0b1633;
+  border-radius: 999px;
+  color: #0b1633;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.operate-cta:hover,
+.operate-cta:focus-visible {
+  background: #0b1633;
+  color: #fff;
+}
+
+.operate-diagram {
+  display: block;
+  width: min(100%, 240px);
+  height: auto;
+  margin: 0 auto 1.35rem;
+}
+
+.operate-cell h3 {
+  margin: 0 0 0.65rem;
+  color: #0b1633;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.3;
+}
+
+.operate-cell p {
+  margin: 0;
+  color: #475569;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.operate-bento__mark {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  pointer-events: none;
+}
+
+.operate-bento__mark::before,
+.operate-bento__mark::after {
+  content: "";
+  position: absolute;
+  background: #cbd5e1;
+}
+
+.operate-bento__mark::before {
+  top: 4px;
+  left: 0;
+  width: 9px;
+  height: 1px;
+}
+
+.operate-bento__mark::after {
+  top: 0;
+  left: 4px;
+  width: 1px;
+  height: 9px;
+}
+
+.operate-bento__mark--a {
+  top: calc(50% - 4px);
+  left: calc(33.333% - 4px);
+}
+
+.operate-bento__mark--b {
+  top: calc(50% - 4px);
+  left: calc(66.666% - 4px);
 }
 
 .portfolio-preview .container,
@@ -1557,6 +1698,10 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   .criteria__grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+
+  .operate-bento {
+    grid-template-rows: 1fr 1fr;
+  }
 }
 
 @media (max-width: 61.24em) {
@@ -1683,11 +1828,20 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 
   .portfolio,
   .portfolio-preview,
+  .operate,
   .different,
   .criteria,
   .merchant-reviews,
   .reassurance {
     padding: 64px 0;
+  }
+
+  .operate-bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .operate-bento__mark {
+    display: none;
   }
 
   .different__compare {
@@ -1747,6 +1901,14 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 @media (max-width: 46.24em) {
   .merchant-reviews__card {
     flex-basis: 100%;
+  }
+
+  .operate-bento {
+    grid-template-columns: 1fr;
+  }
+
+  .operate-cell {
+    padding: 28px 22px;
   }
 }
 
