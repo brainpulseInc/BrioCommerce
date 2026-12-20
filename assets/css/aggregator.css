@@ -1407,6 +1407,10 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
     font-size: 2.05rem;
   }
 
+  .page-home:not(.page-portfolio) .banner__title {
+    font-size: 1.85rem;
+  }
+
   .brands-strip__title {
     font-size: 1.02rem;
     padding: 0 0.5rem;
