@@ -1266,13 +1266,18 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   font-weight: 700;
 }
 
-.portfolio-tiles,
 .criteria__grid {
   display: grid;
   gap: 1.15rem;
 }
 
-.portfolio-tile,
+.portfolio-tiles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+
 .criteria-card {
   position: relative;
   display: flex;
@@ -1288,7 +1293,22 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 }
 
 .portfolio-tile {
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 224px;
+  height: 224px;
+  aspect-ratio: 1 / 1;
+  padding: 1.6rem 1.1rem 1.35rem;
+  border: 1px solid #eef2f6;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .portfolio-tile:hover,
@@ -1300,18 +1320,53 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 .portfolio-tile img {
   width: 72px;
   height: 72px;
-  margin: 0.4rem 0 1rem;
+  margin: 0 0 1rem;
   border-radius: 16px;
   object-fit: cover;
   background: #fff;
+  filter: grayscale(100%) contrast(1.1);
+  transition: filter 0.25s ease;
+}
+
+.portfolio-tile:hover img,
+.portfolio-tile:focus-visible img {
+  filter: grayscale(0%) contrast(1);
 }
 
 .portfolio-tile strong {
   color: #0b1633;
   font-family: var(--font-display);
-  font-size: 1.15rem;
+  font-size: 1.05rem;
   font-weight: 700;
   letter-spacing: -0.02em;
+}
+
+.portfolio-tile--business {
+  color: #cbd5e1;
+}
+
+.portfolio-tile__hatch {
+  display: block;
+  width: 76px;
+  height: 76px;
+  margin: 0 0 1rem;
+  color: #cbd5e1;
+  transition: color 0.25s ease;
+}
+
+.portfolio-tile--business strong {
+  color: #94a3b8;
+  transition: color 0.25s ease;
+}
+
+.portfolio-tile--business:hover .portfolio-tile__hatch,
+.portfolio-tile--business:focus-visible .portfolio-tile__hatch {
+  color: #94a3b8;
+}
+
+.portfolio-tile--business:hover strong,
+.portfolio-tile--business:focus-visible strong {
+  color: #64748b;
 }
 
 .portfolio-tile__pill {
@@ -1493,16 +1548,27 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 }
 
 @media (min-width: 46.25em) {
-  .portfolio-tiles,
   .criteria__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (min-width: 61.25em) {
-  .portfolio-tiles,
   .criteria__grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 61.24em) {
+  .portfolio-tile {
+    width: min(224px, calc((100% - 24px) / 2));
+    height: auto;
+  }
+}
+
+@media (max-width: 28em) {
+  .portfolio-tile {
+    width: min(224px, 100%);
   }
 }
 
