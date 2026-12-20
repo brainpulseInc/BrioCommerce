@@ -303,8 +303,8 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 }
 
 .brands-strip__logos .brands-strip__logo--sunday {
-  height: 34px;
-  max-width: 120px;
+  height: 32px;
+  max-width: 148px;
 }
 
 .brands-strip__logos .brands-strip__logo--lyres {
@@ -1532,7 +1532,8 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   }
 
   .brands-strip__logos .brands-strip__logo--sunday {
-    height: 30px;
+    height: 28px;
+    max-width: 128px;
   }
 
   .brands-strip__logos .brands-strip__logo--lyres,
