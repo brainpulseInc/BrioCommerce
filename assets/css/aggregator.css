@@ -339,6 +339,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 #different,
 #criteria,
 #how-we-operate,
+#ai-native,
 #market-sync,
 #order-merging,
 #nospy,
@@ -964,7 +965,178 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 
 .merchant-reviews {
   padding: 88px 0;
+  background: #fff;
+}
+
+.ai-native {
+  padding: 88px 0;
   background: #fff8f1;
+}
+
+.ai-native .container {
+  display: block;
+  max-width: 1160px;
+}
+
+.ai-native__eyebrow {
+  margin: 0 0 0.85rem;
+  color: #64748b;
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.ai-native__title {
+  margin: 0 0 2rem;
+  color: #0b1633;
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 2.6vw, 2.45rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.ai-native__title span {
+  color: #fb7185;
+}
+
+.ai-native__split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.06);
+}
+
+.ai-native__visual {
+  position: relative;
+  min-height: 520px;
+  background: #0b1633;
+}
+
+.ai-native__glow {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.ai-native__engine {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2.4rem;
+  height: 100%;
+  margin: 0;
+  padding: 48px 40px;
+  list-style: none;
+}
+
+.ai-native__engine li {
+  position: relative;
+  padding: 1.05rem 1.15rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.12), 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.ai-native__engine li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -2.4rem;
+  width: 1.5px;
+  height: 2.4rem;
+  background: linear-gradient(#fb7185, rgba(251, 113, 133, 0.35));
+  transform: translateX(-50%);
+}
+
+.ai-native__engine li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -1.45rem;
+  z-index: 1;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #fb7185;
+  box-shadow: 0 0 12px rgba(251, 113, 133, 0.85);
+  transform: translateX(-50%);
+}
+
+.ai-native__engine span {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: #fb7185;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.ai-native__engine strong {
+  display: block;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+.ai-native__copy {
+  padding: 48px 44px;
+  background: #fff;
+}
+
+.ai-native__lead {
+  margin: 0 0 1.6rem;
+  color: #0b1633;
+  font-family: var(--font-body);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.ai-native__points {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ai-native__points li {
+  padding: 1.05rem 0;
+  border-top: 1px solid #f1f5f9;
+}
+
+.ai-native__points strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #0b1633;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.ai-native__points span {
+  display: block;
+  color: #475569;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.55;
+  text-wrap: pretty;
 }
 
 .merchant-reviews .container {
@@ -1851,11 +2023,24 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   .portfolio,
   .portfolio-preview,
   .operate,
+  .ai-native,
   .different,
   .criteria,
   .merchant-reviews,
   .reassurance {
     padding: 64px 0;
+  }
+
+  .ai-native__split {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-native__visual {
+    min-height: 460px;
+  }
+
+  .ai-native__copy {
+    padding: 32px 24px;
   }
 
   .operate-bento {
