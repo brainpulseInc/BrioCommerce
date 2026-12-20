@@ -664,9 +664,76 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
-  padding: 0.62rem 0;
+  gap: 0.7rem;
+  padding: 0.55rem 0;
   border-top: 1px solid #eef2f7;
+}
+
+.mock-thumb {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  object-fit: cover;
+  background: #f7f7f8;
+}
+
+.mock-row__copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.mock-card--split {
+  display: grid;
+  grid-template-columns: minmax(7.5rem, 9.25rem) minmax(0, 1fr);
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.mock-store {
+  display: flex;
+  flex-direction: column;
+  padding: 0.55rem;
+  border-radius: 10px;
+  background: #f7f7f8;
+}
+
+.mock-store img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #f7f7f8;
+}
+
+.mock-skel {
+  display: block;
+  height: 0.48rem;
+  margin-top: 0.55rem;
+  border-radius: 999px;
+  background: #d5dbe3;
+}
+
+.mock-skel--short {
+  width: 62%;
+  margin-top: 0.38rem;
+}
+
+.mock-store strong {
+  margin-top: 0.55rem;
+  color: #334155;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.mock-rules .mock-title {
+  margin-bottom: 0.45rem;
+}
+
+.mock-rules .mock-row:first-of-type {
+  border-top: 0;
+  padding-top: 0.2rem;
 }
 
 .mock-row b {
@@ -806,6 +873,11 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 
 .mock-float .mock-toggle + span {
   margin-bottom: 0.9rem;
+}
+
+.mock-float--shield {
+  margin-left: 0.15rem;
+  margin-right: auto;
 }
 
 .badge {
@@ -1590,6 +1662,14 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 
   .mock-row {
     align-items: flex-start;
+  }
+
+  .mock-card--split {
+    grid-template-columns: 1fr;
+  }
+
+  .mock-store {
+    max-width: 11rem;
   }
 
   .mock-float {
