@@ -1632,27 +1632,61 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 
 .portfolio-tile {
   position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  display: block;
   width: 224px;
   height: 224px;
   aspect-ratio: 1 / 1;
-  padding: 1.6rem 1.1rem 1.35rem;
+  overflow: hidden;
+  padding: 0;
   border: 1px solid #eef2f6;
   border-radius: 16px;
   background: #fff;
   box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
   text-decoration: none;
   color: inherit;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .portfolio-tile:hover,
 .portfolio-tile:focus-visible {
-  transform: translateY(-4px);
+  border-color: #e2e8f0;
   box-shadow: 0 16px 34px rgba(15, 23, 42, 0.1);
+}
+
+.portfolio-tile:focus-visible {
+  outline: 2px solid #0b1633;
+  outline-offset: 3px;
+}
+
+.portfolio-tile__rest,
+.portfolio-tile__reveal {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.15rem 1rem 1.05rem;
+  text-align: center;
+  transition: opacity 0.28s ease, transform 0.28s ease;
+}
+
+.portfolio-tile__reveal {
+  opacity: 0;
+  transform: translateY(8px);
+  pointer-events: none;
+}
+
+.portfolio-tile:hover .portfolio-tile__rest,
+.portfolio-tile:focus-visible .portfolio-tile__rest {
+  opacity: 0;
+  transform: translateY(-6px);
+}
+
+.portfolio-tile:hover .portfolio-tile__reveal,
+.portfolio-tile:focus-visible .portfolio-tile__reveal {
+  opacity: 1;
+  transform: none;
 }
 
 .portfolio-tile img {
@@ -1663,12 +1697,16 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   object-fit: cover;
   background: #fff;
   filter: grayscale(100%) contrast(1.1);
-  transition: filter 0.25s ease;
+  transition: filter 0.25s ease, width 0.25s ease, height 0.25s ease, margin 0.25s ease;
 }
 
-.portfolio-tile:hover img,
-.portfolio-tile:focus-visible img {
-  filter: grayscale(0%) contrast(1);
+.portfolio-tile__reveal img {
+  width: 40px;
+  height: 40px;
+  margin: 0 0 0.45rem;
+  border-radius: 10px;
+  filter: none;
+  box-shadow: 0 0 0 1px rgba(251, 113, 133, 0.18);
 }
 
 .portfolio-tile strong {
@@ -1677,6 +1715,32 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   font-size: 1.05rem;
   font-weight: 700;
   letter-spacing: -0.02em;
+}
+
+.portfolio-tile__reveal strong {
+  margin: 0 0 0.4rem;
+  font-size: 0.92rem;
+}
+
+.portfolio-tile__desc {
+  display: block;
+  max-width: 11.6rem;
+  color: #475569;
+  font-family: var(--font-body);
+  font-size: 0.74rem;
+  font-weight: 400;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+
+.portfolio-tile__cta {
+  display: block;
+  margin-top: 0.55rem;
+  color: #0b1633;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
 }
 
 .portfolio-tile--business {
@@ -1689,22 +1753,31 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   height: 76px;
   margin: 0 0 1rem;
   color: #cbd5e1;
-  transition: color 0.25s ease;
 }
 
 .portfolio-tile--business strong {
   color: #94a3b8;
-  transition: color 0.25s ease;
 }
 
-.portfolio-tile--business:hover .portfolio-tile__hatch,
-.portfolio-tile--business:focus-visible .portfolio-tile__hatch {
-  color: #94a3b8;
+.portfolio-tile--business .portfolio-tile__desc {
+  max-width: 10.4rem;
+  color: #0b1633;
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.35;
 }
 
-.portfolio-tile--business:hover strong,
-.portfolio-tile--business:focus-visible strong {
-  color: #64748b;
+@media (hover: none) {
+  .portfolio-tile__rest {
+    opacity: 0;
+  }
+
+  .portfolio-tile__reveal {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 .portfolio-tile__pill {
@@ -1911,6 +1984,10 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 @media (max-width: 28em) {
   .portfolio-tile {
     width: min(224px, 100%);
+  }
+
+  .portfolio-tile__desc {
+    font-size: 0.72rem;
   }
 }
 
