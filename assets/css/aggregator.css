@@ -1148,7 +1148,8 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   text-wrap: pretty;
 }
 
-.different__lead {
+.different__lead,
+.criteria__lead {
   text-wrap: balance;
 }
 
