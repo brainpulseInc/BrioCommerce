@@ -241,11 +241,18 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   }
 }
 
-.thesis,
 .portfolio,
 #contact,
 #portfolio,
-#thesis {
+#portfolio-preview,
+#different,
+#criteria,
+#market-sync,
+#order-merging,
+#nospy,
+#vanga-ai,
+#enlistly,
+#daily-deals {
   scroll-margin-top: 7rem;
 }
 
@@ -1079,10 +1086,262 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 
 .footer__note {
   margin: 0.75rem 0 0;
-  max-width: 20.5rem;
+  max-width: 24rem;
   color: #64748b;
   font-size: 0.875rem;
   line-height: 1.5;
+}
+
+.banner__subtitle {
+  max-width: 100%;
+  margin: 1rem auto 0;
+  color: #cbd5e1;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.banner--compact {
+  padding: 3.4rem 0 3.6rem;
+}
+
+.banner--compact .banner__title {
+  font-size: clamp(2.1rem, 3.4vw, 3rem);
+}
+
+.portfolio-preview,
+.criteria {
+  padding: 88px 0;
+  background: #fff8f1;
+}
+
+.different {
+  padding: 88px 0;
+  background: #fff;
+}
+
+.portfolio-preview .container,
+.different .container,
+.criteria .container {
+  display: block;
+  text-align: center;
+}
+
+.portfolio-preview__heading,
+.different__heading,
+.criteria__heading {
+  margin: 0 0 0.85rem;
+  color: #0b1633;
+  font-size: clamp(2rem, 3vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.portfolio-preview__lead,
+.different__lead,
+.criteria__lead {
+  max-width: 46rem;
+  margin: 0 auto 2.4rem;
+  color: #475569;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+.different__lead strong {
+  color: #0b1633;
+  font-weight: 700;
+}
+
+.portfolio-tiles,
+.criteria__grid {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.portfolio-tile,
+.criteria-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2.1rem 1.4rem 1.7rem;
+  border: 1px solid #eef2f6;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
+  text-decoration: none;
+  color: inherit;
+}
+
+.portfolio-tile {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.portfolio-tile:hover,
+.portfolio-tile:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 34px rgba(15, 23, 42, 0.1);
+}
+
+.portfolio-tile img {
+  width: 72px;
+  height: 72px;
+  margin: 0.4rem 0 1rem;
+  border-radius: 16px;
+  object-fit: cover;
+  background: #fff;
+}
+
+.portfolio-tile strong {
+  color: #0b1633;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.portfolio-tile__pill {
+  position: absolute;
+  top: 0.9rem;
+  right: 0.9rem;
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.portfolio-tile__pill--active {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.portfolio-tile__pill--sold {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.portfolio-preview__action {
+  margin-top: 2.2rem;
+}
+
+.button--learn {
+  border-radius: 999px;
+  padding: 0.9rem 1.45rem;
+  background: #0b1633;
+  color: #fff;
+  font-weight: 600;
+}
+
+.button--learn:hover,
+.button--learn:focus {
+  background: #132044;
+  color: #fff;
+}
+
+.different__card {
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 40px 44px;
+  border-radius: 20px;
+  background: #0b1633;
+  box-shadow: 0 18px 40px rgba(11, 22, 51, 0.18);
+  text-align: left;
+}
+
+.different__logo {
+  display: block;
+  width: 78px;
+  height: auto;
+  margin: 0 auto 1.6rem;
+}
+
+.different__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.different__list li {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0 0 0.95rem;
+  color: #fff;
+  font-size: 0.98rem;
+  line-height: 1.4;
+}
+
+.different__list li:last-child {
+  margin-bottom: 0;
+}
+
+.different__check {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #dbeafe;
+}
+
+.different__check svg {
+  width: 14px;
+  height: 14px;
+}
+
+.criteria-card {
+  padding: 1.8rem 1.35rem 1.6rem;
+}
+
+.criteria-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 1rem;
+  border-radius: 50%;
+  background: #f1f5f9;
+}
+
+.criteria-card__icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.criteria-card h3 {
+  margin: 0 0 0.55rem;
+  color: #0b1633;
+  font-size: 1.12rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.criteria-card p {
+  margin: 0;
+  color: #475569;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+@media (min-width: 46.25em) {
+  .portfolio-tiles,
+  .criteria__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 61.25em) {
+  .portfolio-tiles,
+  .criteria__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 .footer__navigation-anchor,
@@ -1161,11 +1420,22 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
     width: 128px;
   }
 
-  .thesis,
   .portfolio,
+  .portfolio-preview,
+  .different,
+  .criteria,
   .merchant-reviews,
   .reassurance {
     padding: 64px 0;
+  }
+
+  .different__card {
+    padding: 32px 24px;
+  }
+
+  .banner__subtitle {
+    font-size: 0.95rem;
+    white-space: normal;
   }
 
   .merchant-reviews__header {
