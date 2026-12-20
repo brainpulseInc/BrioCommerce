@@ -227,10 +227,46 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 
 .brands-strip__logos img {
   display: block;
-  width: 148px;
-  height: auto;
-  max-width: 100%;
+  width: auto;
+  height: 26px;
+  max-width: 168px;
   object-fit: contain;
+  opacity: 0.82;
+  transition: opacity 0.2s ease;
+}
+
+.brands-strip__logos img:hover {
+  opacity: 1;
+}
+
+.brands-strip__logos .brands-strip__logo--pandora {
+  height: 22px;
+  max-width: 150px;
+}
+
+.brands-strip__logos .brands-strip__logo--thermaltake {
+  height: 28px;
+  max-width: 188px;
+}
+
+.brands-strip__logos .brands-strip__logo--sunday {
+  height: 34px;
+  max-width: 120px;
+}
+
+.brands-strip__logos .brands-strip__logo--lyres {
+  height: 38px;
+  max-width: 156px;
+}
+
+.brands-strip__logos .brands-strip__logo--kikkerland {
+  height: 22px;
+  max-width: 168px;
+}
+
+.brands-strip__logos .brands-strip__logo--amg {
+  height: 36px;
+  max-width: 156px;
 }
 
 @media (min-width: 61.25em) {
@@ -1426,7 +1462,25 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   }
 
   .brands-strip__logos img {
-    width: 128px;
+    max-width: 140px;
+  }
+
+  .brands-strip__logos .brands-strip__logo--pandora,
+  .brands-strip__logos .brands-strip__logo--kikkerland {
+    height: 18px;
+  }
+
+  .brands-strip__logos .brands-strip__logo--thermaltake {
+    height: 24px;
+  }
+
+  .brands-strip__logos .brands-strip__logo--sunday {
+    height: 30px;
+  }
+
+  .brands-strip__logos .brands-strip__logo--lyres,
+  .brands-strip__logos .brands-strip__logo--amg {
+    height: 32px;
   }
 
   .portfolio,
