@@ -159,6 +159,49 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   text-align: center;
 }
 
+.page-home:not(.page-portfolio) .banner {
+  display: flex;
+  align-items: center;
+  min-height: 75vh;
+  padding: 3.5rem 0 4rem;
+  background: #0b1633;
+}
+
+.page-home:not(.page-portfolio) .banner .container {
+  display: block;
+  justify-content: flex-start;
+  max-width: 78rem;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  text-align: left;
+}
+
+.page-home:not(.page-portfolio) .banner__content,
+.page-home:not(.page-portfolio) .banner__title {
+  max-width: none;
+  margin: 0;
+  text-align: left;
+}
+
+.page-home:not(.page-portfolio) .banner__title {
+  font-size: clamp(2.15rem, 7.2vw, 2.7rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+}
+
+@media (min-width: 768px) {
+  .page-home:not(.page-portfolio) .banner {
+    min-height: 88vh;
+    padding: 4.5rem 0 5rem;
+  }
+
+  .page-home:not(.page-portfolio) .banner__title {
+    font-size: clamp(2.4rem, 4.8vw, 4.1rem);
+  }
+}
+
 .banner__content {
   width: 100%;
   max-width: 860px;
@@ -1458,6 +1501,10 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
     font-size: 2.05rem;
   }
 
+  .page-home:not(.page-portfolio) .banner {
+    padding: 3.25rem 0 3.75rem;
+  }
+
   .page-home:not(.page-portfolio) .banner__title {
     font-size: 1.85rem;
   }
@@ -1558,5 +1605,11 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 @media (min-width: 61.25em) {
   .page-home .navigation__button {
     display: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .page-home:not(.page-portfolio) .banner__title {
+    font-size: clamp(2.4rem, 4.8vw, 4.1rem);
   }
 }
