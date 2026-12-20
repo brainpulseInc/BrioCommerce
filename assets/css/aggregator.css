@@ -181,6 +181,16 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   color: var(--brio-rose);
 }
 
+.hero-break {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .hero-break {
+    display: inline;
+  }
+}
+
 .brands-strip {
   background: #fff;
   border-bottom: 1px solid #eef2f6;
