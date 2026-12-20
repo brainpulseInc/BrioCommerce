@@ -36,6 +36,8 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 .header__logo-light,
 .header__logo-dark {
   width: 100%;
+  height: auto;
+  object-fit: contain;
   display: block;
 }
 
@@ -1384,7 +1386,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 32px;
+  height: 40px;
   margin: 0 auto 1.55rem;
 }
 
@@ -1397,7 +1399,10 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 }
 
 .different__logo {
-  width: 78px;
+  display: block;
+  width: auto;
+  height: 40px;
+  object-fit: contain;
 }
 
 .different__list {
@@ -1498,6 +1503,12 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   .criteria__grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+}
+
+.footer__logo {
+  width: 6.125rem;
+  height: auto;
+  object-fit: contain;
 }
 
 .footer__navigation-anchor,
