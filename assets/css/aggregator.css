@@ -1261,10 +1261,11 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 .operate-eyebrow {
   margin: 0 0 1.15rem;
   color: #64748b;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-family: var(--font-display);
   font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
   text-transform: uppercase;
 }
 
@@ -1274,8 +1275,8 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   font-family: var(--font-display);
   font-size: clamp(1.85rem, 2.4vw, 2.35rem);
   font-weight: 700;
-  letter-spacing: -0.035em;
-  line-height: 1.12;
+  letter-spacing: -0.02em;
+  line-height: normal;
 }
 
 .operate-title__accent {
@@ -1285,8 +1286,11 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 .operate-sub {
   margin: 0.9rem 0 0;
   color: #475569;
+  font-family: var(--font-body);
   font-size: 14px;
-  line-height: 1.45;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 1.55;
 }
 
 .operate-cell--title .operate-sub {
@@ -1301,9 +1305,11 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   border: 1px solid #0b1633;
   border-radius: 999px;
   color: #0b1633;
+  font-family: var(--font-body);
   font-size: 0.92rem;
   font-weight: 600;
-  letter-spacing: 0;
+  letter-spacing: normal;
+  line-height: 1;
   text-decoration: none;
   text-transform: none;
   transition: background-color 0.2s ease, color 0.2s ease;
@@ -1323,19 +1329,22 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 }
 
 .operate-cell h3 {
-  margin: 0 0 0.65rem;
+  margin: 0 0 0.55rem;
   color: #0b1633;
   font-family: var(--font-display);
-  font-size: 1.05rem;
+  font-size: 1.12rem;
   font-weight: 700;
-  letter-spacing: -0.03em;
-  line-height: 1.3;
+  letter-spacing: -0.02em;
+  line-height: normal;
 }
 
 .operate-cell p:not(.operate-eyebrow):not(.operate-sub) {
   margin: 0;
   color: #475569;
+  font-family: var(--font-body);
   font-size: 0.95rem;
+  font-weight: 400;
+  letter-spacing: normal;
   line-height: 1.55;
   text-wrap: pretty;
 }
