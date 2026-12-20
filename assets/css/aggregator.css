@@ -1100,6 +1100,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   min-width: 64px;
   padding: 5px;
   object-fit: contain;
+  overflow: hidden;
   border: 1px solid #e5e7eb;
   border-radius: 50%;
   background: #fff;
@@ -1451,24 +1452,22 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 }
 
 .criteria-card {
-  padding: 1.8rem 1.35rem 1.6rem;
+  padding: 2rem 1.4rem 1.7rem;
 }
 
 .criteria-card__icon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 52px;
-  height: 52px;
-  margin-bottom: 1rem;
-  border: 1px solid rgba(11, 22, 51, 0.08);
-  border-radius: 14px;
-  background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+  width: 64px;
+  height: 64px;
+  margin-bottom: 1.15rem;
 }
 
 .criteria-card__icon svg {
-  width: 28px;
-  height: 28px;
+  display: block;
+  width: 64px;
+  height: 64px;
 }
 
 .criteria-card h3 {
