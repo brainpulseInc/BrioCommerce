@@ -4,7 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <meta name="description" content="Brio is a Montreal-based Shopify SaaS group. We buy proven e-commerce software and run it AI-native — shipping faster so merchants win.">
+  <meta name="description" content="Brio Commerce is a Canada-based Shopify SaaS group. We buy proven Shopify SaaS businesses and run them AI-native — shipping faster so merchants win.">
+  <link rel="canonical" href="https://briocommerce.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://briocommerce.com/">
+  <meta property="og:title" content="Brio Commerce — Shopify SaaS">
+  <meta property="og:description" content="We buy proven Shopify SaaS businesses and run them AI-native — shipping faster so merchants win.">
+  <meta property="og:image" content="https://briocommerce.com/assets/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Brio Commerce — Shopify SaaS">
+  <meta name="twitter:description" content="We buy proven Shopify SaaS businesses and run them AI-native — shipping faster so merchants win.">
+  <meta name="twitter:image" content="https://briocommerce.com/assets/images/og-image.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&family=Roboto&display=swap" rel="stylesheet">
@@ -20,34 +31,48 @@
   <title>Brio Commerce — Shopify SaaS</title>
 </head>
 <body class="page-home">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="header">
     <div class="container">
-      <a class="header__logo" href="index.html">
+      <a class="header__logo" href="/">
         <img class="header__logo-light" src="assets/icons/brio-logo-white.svg" alt="Brio Commerce">
         <img class="header__logo-dark" src="assets/icons/brio-logo.c2fbef54.svg" alt="" aria-hidden="true">
       </a>
-      <button class="navigation__button" type="button" aria-label="Open menu">
+      <button class="navigation__button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation">
         <span class="navigation__button-line"></span>
         <span class="navigation__button-line"></span>
         <span class="navigation__button-line"></span>
       </button>
-      <nav class="navigation" aria-label="Primary">
+      <nav class="navigation" id="primary-navigation" aria-label="Primary">
         <ul class="navigation__list">
           <li class="navigation__item"><a class="navigation__anchor" href="#portfolio">Portfolio</a></li>
           <li class="navigation__item"><a class="navigation__anchor" href="#how-we-operate">How we operate</a></li>
           <li class="navigation__item"><a class="navigation__anchor" href="#how-were-different">How we're different</a></li>
           <li class="navigation__item"><a class="navigation__anchor" href="#what-we-look-for">What we look for</a></li>
+          <li class="navigation__item navigation__item--contact"><a class="navigation__anchor navigation__anchor--contact" href="#contact">Get in touch</a></li>
         </ul>
       </nav>
       <a class="button button--header" href="#contact">Get in touch</a>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="banner">
       <div class="container">
         <div class="banner__content">
           <h1 class="banner__title">We buy proven Shopify SaaS businesses <br class="hero-break">and run them <span class="banner__accent">AI&#8209;native</span> — <br class="hero-break">shipping faster so <span class="banner__accent">merchants&nbsp;win</span>.</h1>
+          <p class="banner__sub">Founder-friendly exits for profitable Shopify SaaS — full or partial buyouts, seamless handoff, and a direct reply within 24 hours.</p>
+          <div class="banner__actions">
+            <a class="button button--hero" href="mailto:questions@briocommerce.com?subject=Confidential%20acquisition%20inquiry">Start a confidential conversation</a>
+            <a class="banner__secondary" href="#portfolio">See our portfolio</a>
+          </div>
+          <ul class="banner__proof">
+            <li>6 Shopify SaaS businesses</li>
+            <li>23,000+ Shopify brands</li>
+            <li>Canada-based</li>
+            <li>Full or partial buyouts</li>
+            <li>Reply within 24 hours</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -73,72 +98,78 @@
         <div class="portfolio-tiles">
           <a class="portfolio-tile" href="https://apps.shopify.com/market-sync-multi-channel" target="_blank" rel="noopener noreferrer">
             <span class="portfolio-tile__rest">
-              <img src="assets/images/market-sync-logo.png" alt="">
-              <strong>Market Sync</strong>
+              <img src="assets/images/market-sync-logo.png" alt="Market Sync">
+              <strong aria-hidden="true">Market Sync</strong>
+              <span class="portfolio-tile__hint" aria-hidden="true">View listing ↗</span>
             </span>
             <span class="portfolio-tile__reveal">
-              <img src="assets/images/market-sync-logo.png" alt="">
-              <strong>Market Sync</strong>
+              <img src="assets/images/market-sync-logo.png" alt="" aria-hidden="true">
+              <strong aria-hidden="true">Market Sync</strong>
               <span class="portfolio-tile__desc">Syncs Shopify catalogs, inventory, and orders across global marketplaces.</span>
               <span class="portfolio-tile__cta">View listing →</span>
             </span>
           </a>
           <a class="portfolio-tile" href="https://apps.shopify.com/order-merging" target="_blank" rel="noopener noreferrer">
             <span class="portfolio-tile__rest">
-              <img src="assets/images/apps/order-merging.jpg" alt="">
-              <strong>Order Merging</strong>
+              <img src="assets/images/apps/order-merging.jpg" alt="Order Merging">
+              <strong aria-hidden="true">Order Merging</strong>
+              <span class="portfolio-tile__hint" aria-hidden="true">View listing ↗</span>
             </span>
             <span class="portfolio-tile__reveal">
-              <img src="assets/images/apps/order-merging.jpg" alt="">
-              <strong>Order Merging</strong>
+              <img src="assets/images/apps/order-merging.jpg" alt="" aria-hidden="true">
+              <strong aria-hidden="true">Order Merging</strong>
               <span class="portfolio-tile__desc">Combines duplicate Shopify orders automatically to cut fulfillment and shipping costs.</span>
               <span class="portfolio-tile__cta">View listing →</span>
             </span>
           </a>
           <a class="portfolio-tile" href="https://apps.shopify.com/no-spy" target="_blank" rel="noopener noreferrer">
             <span class="portfolio-tile__rest">
-              <img src="assets/images/apps/nospy.jpg" alt="">
-              <strong>NoSpy</strong>
+              <img src="assets/images/apps/nospy.jpg" alt="NoSpy">
+              <strong aria-hidden="true">NoSpy</strong>
+              <span class="portfolio-tile__hint" aria-hidden="true">View listing ↗</span>
             </span>
             <span class="portfolio-tile__reveal">
-              <img src="assets/images/apps/nospy.jpg" alt="">
-              <strong>NoSpy</strong>
+              <img src="assets/images/apps/nospy.jpg" alt="" aria-hidden="true">
+              <strong aria-hidden="true">NoSpy</strong>
               <span class="portfolio-tile__desc">Protects Shopify storefronts from product scrapers, spy tools, and competitor snooping.</span>
               <span class="portfolio-tile__cta">View listing →</span>
             </span>
           </a>
           <a class="portfolio-tile" href="https://apps.shopify.com/upsellin" target="_blank" rel="noopener noreferrer">
             <span class="portfolio-tile__rest">
-              <img src="assets/images/apps/vanga.jpg" alt="">
-              <strong>Vanga AI</strong>
+              <img src="assets/images/apps/vanga.jpg" alt="Vanga AI">
+              <strong aria-hidden="true">Vanga AI</strong>
+              <span class="portfolio-tile__hint" aria-hidden="true">View listing ↗</span>
             </span>
             <span class="portfolio-tile__reveal">
-              <img src="assets/images/apps/vanga.jpg" alt="">
-              <strong>Vanga AI</strong>
+              <img src="assets/images/apps/vanga.jpg" alt="" aria-hidden="true">
+              <strong aria-hidden="true">Vanga AI</strong>
               <span class="portfolio-tile__desc">AI-powered post-purchase and in-cart upsells that lift Shopify average order value.</span>
               <span class="portfolio-tile__cta">View listing →</span>
             </span>
           </a>
           <a class="portfolio-tile" href="https://apps.shopify.com/enlistly" target="_blank" rel="noopener noreferrer">
             <span class="portfolio-tile__rest">
-              <img src="assets/images/apps/enlistly.jpg" alt="">
-              <strong>Enlistly</strong>
+              <img src="assets/images/apps/enlistly.jpg" alt="Enlistly">
+              <strong aria-hidden="true">Enlistly</strong>
+              <span class="portfolio-tile__hint" aria-hidden="true">View listing ↗</span>
             </span>
             <span class="portfolio-tile__reveal">
-              <img src="assets/images/apps/enlistly.jpg" alt="">
-              <strong>Enlistly</strong>
+              <img src="assets/images/apps/enlistly.jpg" alt="" aria-hidden="true">
+              <strong aria-hidden="true">Enlistly</strong>
               <span class="portfolio-tile__desc">Runs affiliate and creator referral programs with automated commission tracking.</span>
               <span class="portfolio-tile__cta">View listing →</span>
             </span>
           </a>
           <a class="portfolio-tile" href="https://apps.shopify.com/daily-deals-6" target="_blank" rel="noopener noreferrer">
             <span class="portfolio-tile__rest">
-              <img src="assets/images/apps/daily-deals.jpg" alt="">
-              <strong>Daily Deals</strong>
+              <img src="assets/images/apps/daily-deals.jpg" alt="Daily Deals">
+              <strong aria-hidden="true">Daily Deals</strong>
+              <span class="portfolio-tile__hint" aria-hidden="true">View listing ↗</span>
             </span>
             <span class="portfolio-tile__reveal">
-              <img src="assets/images/apps/daily-deals.jpg" alt="">
-              <strong>Daily Deals</strong>
+              <img src="assets/images/apps/daily-deals.jpg" alt="" aria-hidden="true">
+              <strong aria-hidden="true">Daily Deals</strong>
               <span class="portfolio-tile__desc">Schedules flash sales, countdown timers, and automated storewide promotions.</span>
               <span class="portfolio-tile__cta">View listing →</span>
             </span>
@@ -158,6 +189,7 @@
                 <rect width="80" height="80" fill="url(#business-hatch)" clip-path="url(#business-circle)"></rect>
               </svg>
               <strong>Your business</strong>
+              <span class="portfolio-tile__hint" aria-hidden="true">Let's talk ↗</span>
             </span>
             <span class="portfolio-tile__reveal">
               <span class="portfolio-tile__desc">Building a profitable Shopify SaaS? Let's talk →</span>
@@ -331,7 +363,7 @@
             <ul class="different__list">
               <li><span class="different__check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.2 6.4 11l6.1-6.4" fill="none" stroke="#0B1633" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Full or partial buyout</li>
               <li><span class="different__check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.2 6.4 11l6.1-6.4" fill="none" stroke="#0B1633" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Fast, expedited process</li>
-              <li><span class="different__check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.2 6.4 11l6.1-6.4" fill="none" stroke="#0B1633" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Founders can stay or transition out</li>
+              <li><span class="different__check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.2 6.4 11l6.1-6.4" fill="none" stroke="#0B1633" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Founders can stay or step away</li>
               <li><span class="different__check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.2 6.4 11l6.1-6.4" fill="none" stroke="#0B1633" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Simple structure, clean close</li>
               <li><span class="different__check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.2 6.4 11l6.1-6.4" fill="none" stroke="#0B1633" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>AI-native engineering, product &amp; support</li>
               <li><span class="different__check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.2 6.4 11l6.1-6.4" fill="none" stroke="#0B1633" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Built to protect merchant trust</li>
@@ -532,8 +564,8 @@
       <div class="container">
         <div class="merchant-reviews__header">
           <div class="merchant-reviews__intro">
-            <h2 class="merchant-reviews__title" id="merchant-reviews-title">Trusted by retailers of all sizes.</h2>
-            <p class="merchant-reviews__lead">Built and operated with performance and responsive merchant support in mind.</p>
+            <h2 class="merchant-reviews__title" id="merchant-reviews-title">Merchants love the products we run.</h2>
+            <p class="merchant-reviews__lead">Proof that we keep support fast and products reliable long after an acquisition.</p>
           </div>
           <div class="merchant-reviews__controls">
             <button class="merchant-reviews__nav" type="button" data-reviews-prev aria-label="Previous merchant reviews">
@@ -660,7 +692,7 @@
           <h2 class="reassurance__title">Acquisitions &amp; partnerships</h2>
           <p class="reassurance__description">Interested in discussing a Shopify SaaS acquisition or partnership? Direct to our founding operators — reply within 24 hours.</p>
         </div>
-        <a class="button button--contact" onclick="Beacon('open');" href="#0">Start a confidential conversation</a>
+        <a class="button button--contact" href="mailto:questions@briocommerce.com?subject=Confidential%20acquisition%20inquiry">Start a confidential conversation</a>
       </div>
     </section>
   </main>
@@ -669,7 +701,7 @@
     <div class="container">
       <div class="footer__top">
         <div>
-          <a href="index.html"><img class="footer__logo" src="assets/icons/brio-logo.c2fbef54.svg" alt="Brio Commerce"></a>
+          <a href="/"><img class="footer__logo" src="assets/icons/brio-logo.c2fbef54.svg" alt="Brio Commerce"></a>
           <p class="footer__note">Brio is a Canada-based Shopify SaaS group.<br>We buy proven e-commerce software and run it AI-native — shipping faster so merchants win.</p>
         </div>
         <nav class="footer__navigation">
@@ -697,17 +729,18 @@
         <div class="footer__copyright">© 2026 Brio Commerce Inc</div>
         <nav class="footer__navigation-legal">
           <ul class="footer__navigation-legal-list">
-            <li class="footer__navigation-legal-item"><a class="footer__navigation-legal-anchor" href="terms.html">Terms</a></li>
-            <li class="footer__navigation-legal-item"><a class="footer__navigation-legal-anchor" href="privacy.html">Privacy</a></li>
+            <li class="footer__navigation-legal-item"><a class="footer__navigation-legal-anchor" href="/terms">Terms</a></li>
+            <li class="footer__navigation-legal-item"><a class="footer__navigation-legal-anchor" href="/privacy">Privacy</a></li>
           </ul>
         </nav>
       </div>
     </div>
   </footer>
 
+  <button class="back-to-top" type="button" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 15.5V5.5M10 5.5 5.5 10M10 5.5 14.5 10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
   <script src="assets/js/index.ec084454.js"></script>
   <script src="assets/js/aggregator.js"></script>
-  <script type="text/javascript">!function(e,t,n){function a(){var e=t.getElementsByTagName("script")[0],n=t.createElement("script");n.type="text/javascript",n.async=!0,n.src="https://beacon-v2.helpscout.net",e.parentNode.insertBefore(n,e)}if(e.Beacon=n=function(t,n,a){e.Beacon.readyQueue.push({method:t,options:n,data:a})},n.readyQueue=[],"complete"===t.readyState)return a();e.attachEvent?e.attachEvent("onload",a):e.addEventListener("load",a,!1)}(window,document,window.Beacon||function(){});</script>
-  <script type="text/javascript">window.Beacon('init', '0331fcef-596f-4c9b-ab0f-468a73f229ef')</script>
 </body>
 </html>
