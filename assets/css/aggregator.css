@@ -200,7 +200,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   }
 
   .page-home:not(.page-portfolio) .banner__title {
-    font-size: clamp(2.4rem, 4.8vw, 4.1rem);
+    font-size: clamp(2.4rem, 4.55vw, 3.9rem);
   }
 }
 
@@ -2006,9 +2006,24 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   background: #fff;
 }
 
-.page-home .header.is-scrolled .navigation__button-line,
-.page-home .navigation__button.is-active .navigation__button-line {
+.page-home .header.is-scrolled .navigation__button-line {
   background: #0b1633;
+}
+
+.page-home .navigation__button.is-active .navigation__button-line {
+  background: #fff;
+}
+
+.page-home .navigation__button.is-active::before {
+  border-color: #fff;
+}
+
+.page-home .header.is-scrolled .navigation__button.is-active .navigation__button-line {
+  background: #0b1633;
+}
+
+.page-home .header.is-scrolled .navigation__button.is-active::before {
+  border-color: #0b1633;
 }
 
 @media (max-width: 61.24em) {
@@ -2221,6 +2236,6 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 
 @media (min-width: 768px) {
   .page-home:not(.page-portfolio) .banner__title {
-    font-size: clamp(2.4rem, 4.8vw, 4.1rem);
+    font-size: clamp(2.4rem, 4.55vw, 3.9rem);
   }
 }
