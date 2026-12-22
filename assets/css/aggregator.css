@@ -2349,7 +2349,7 @@ main[id] {
 
 .banner__sub {
   max-width: 38.5rem;
-  margin: 1.05rem 0 0;
+  margin: 1.7rem 0 0;
   color: rgba(255, 255, 255, 0.84);
   font-family: var(--font-body);
   font-size: clamp(1.02rem, 1.35vw, 1.22rem);
@@ -2364,7 +2364,7 @@ main[id] {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.85rem 1.2rem;
-  margin-top: 1.3rem;
+  margin-top: 1.95rem;
 }
 
 a.button.button--hero,
@@ -2600,8 +2600,13 @@ a.button.button--navy:focus {
 }
 
 @media (max-width: 40em) {
+  .banner__sub {
+    margin-top: 1.4rem;
+  }
+
   .banner__actions {
     align-items: flex-start;
+    margin-top: 1.7rem;
   }
 
   .page-home:not(.page-portfolio) .banner {
