@@ -2,6 +2,9 @@
   "name": "briocommerce",
   "main": "src/worker.js",
   "compatibility_date": "2026-12-21",
+  "build": {
+    "command": "npm run build"
+  },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
