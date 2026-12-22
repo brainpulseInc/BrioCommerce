@@ -1324,6 +1324,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 .reassurance {
   padding: 88px 0;
   background: #0b1633;
+  text-align: left;
 }
 
 .page-home .reassurance .container {
@@ -2837,6 +2838,7 @@ a.button.button--navy:focus {
   align-items: stretch;
   justify-content: flex-start;
   gap: 1.6rem;
+  text-align: left;
 }
 
 .reassurance__description span {
@@ -3062,6 +3064,12 @@ a.button.button--navy:focus {
 
   .contact-form__grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .reassurance {
+    padding-bottom: 104px;
   }
 }
 
