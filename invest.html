@@ -44,8 +44,7 @@
       <nav class="navigation" id="primary-navigation" aria-label="Primary">
         <ul class="navigation__list">
           <li class="navigation__item"><a class="navigation__anchor" href="/#portfolio">Portfolio</a></li>
-          <li class="navigation__item"><a class="navigation__anchor" href="/#how-we-operate">How we operate</a></li>
-          <li class="navigation__item"><a class="navigation__anchor" href="/#how-were-different">How we're different</a></li>
+          <li class="navigation__item"><a class="navigation__anchor" href="/#playbook">Playbook</a></li>
           <li class="navigation__item"><a class="navigation__anchor" href="/#thesis">Thesis</a></li>
           <li class="navigation__item"><a class="navigation__anchor" href="/invest" aria-current="page">Invest</a></li>
           <li class="navigation__item navigation__item--contact"><a class="navigation__anchor navigation__anchor--contact" href="/#contact">Get in touch</a></li>
@@ -62,14 +61,16 @@
         <h1>Invest with us</h1>
         <p class="invest__intro">Brio buys proven Shopify SaaS businesses and runs them AI-native.</p>
 
-        <form class="invest__form" action="mailto:questions@briocommerce.com" method="post" enctype="text/plain">
+        <form class="invest__form" id="invest-form" novalidate>
           <div class="invest__field">
             <label for="invest-name">Your Name</label>
             <input id="invest-name" name="name" type="text" required placeholder="Jane Doe" autocomplete="name">
+            <p class="invest__error" id="invest-name-error" hidden></p>
           </div>
           <div class="invest__field">
             <label for="invest-email">Email Address</label>
             <input id="invest-email" name="email" type="email" required placeholder="jane@example.com" autocomplete="email">
+            <p class="invest__error" id="invest-email-error" hidden></p>
           </div>
           <div class="invest__field">
             <label for="invest-preference">Investment Preference</label>
@@ -80,28 +81,33 @@
               <option>Operating &amp; advisory partnership</option>
               <option>Other</option>
             </select>
+            <p class="invest__error" id="invest-preference-error" hidden></p>
           </div>
           <div class="invest__field">
             <label for="invest-min">Minimum Investment Interest</label>
-            <input id="invest-min" name="minimum" type="text" placeholder="$25,000" inputmode="decimal" autocomplete="off">
+            <input id="invest-min" name="minInvestment" type="text" placeholder="$25,000" inputmode="decimal" autocomplete="off">
           </div>
           <div class="invest__field">
             <label for="invest-max">Maximum Investment Interest</label>
-            <input id="invest-max" name="maximum" type="text" placeholder="$100,000" inputmode="decimal" autocomplete="off">
+            <input id="invest-max" name="maxInvestment" type="text" placeholder="$100,000" inputmode="decimal" autocomplete="off">
           </div>
           <div class="invest__field">
             <label for="invest-experience">Investment Experience</label>
             <textarea id="invest-experience" name="experience" placeholder="Tell us briefly about your investing background or what you're looking for."></textarea>
+          </div>
+          <div class="invest__honey" aria-hidden="true">
+            <label for="invest-website">Website</label>
+            <input id="invest-website" name="website" type="text" tabindex="-1" autocomplete="off">
           </div>
           <p class="invest__note">Details shared will remain confidential.</p>
           <button class="invest__submit" type="submit">Submit</button>
         </form>
 
         <section class="invest__confirm" hidden>
-          <h2>Inquiry ready to send</h2>
-          <p>Your details are below. If a mail app did not open, copy them or email <a class="invest__mail" href="mailto:questions@briocommerce.com">questions@briocommerce.com</a>.</p>
-          <pre class="invest__summary"></pre>
-          <div class="invest__confirm-actions">
+          <h2>Inquiry received</h2>
+          <p class="invest__confirm-copy">Our founding operators will review your note and follow up within 24 hours.</p>
+          <pre class="invest__summary" hidden></pre>
+          <div class="invest__confirm-actions" hidden>
             <button class="invest__copy" type="button">Copy details</button>
             <a class="invest__mail" href="mailto:questions@briocommerce.com">questions@briocommerce.com</a>
           </div>
@@ -130,11 +136,10 @@
           <ul class="footer__navigation-list">
             <li class="footer__navigation-item"><h3 class="footer__navigation-title">Company</h3></li>
             <li class="footer__navigation-item"><a class="footer__navigation-anchor" href="/#portfolio">Portfolio</a></li>
-            <li class="footer__navigation-item"><a class="footer__navigation-anchor" href="/#how-we-operate">How we operate</a></li>
-            <li class="footer__navigation-item"><a class="footer__navigation-anchor" href="/#how-were-different">How we're different</a></li>
+            <li class="footer__navigation-item"><a class="footer__navigation-anchor" href="/#playbook">Playbook</a></li>
             <li class="footer__navigation-item"><a class="footer__navigation-anchor" href="/#thesis">Thesis</a></li>
             <li class="footer__navigation-item"><a class="footer__navigation-anchor" href="/invest" aria-current="page">Invest</a></li>
-            <li class="footer__navigation-item"><a class="footer__navigation-anchor" href="mailto:questions@briocommerce.com?subject=Confidential%20acquisition%20inquiry">Contact Us</a></li>
+            <li class="footer__navigation-item"><a class="footer__navigation-anchor" href="/#contact">Contact Us</a></li>
           </ul>
         </nav>
       </div>
