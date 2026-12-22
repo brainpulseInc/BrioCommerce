@@ -13,6 +13,18 @@
     window.addEventListener("resize", updateHeader);
   }
 
+  var backToTop = document.querySelector(".back-to-top");
+  if (backToTop) {
+    function updateBackToTop() {
+      backToTop.hidden = window.scrollY < 600;
+    }
+    updateBackToTop();
+    window.addEventListener("scroll", updateBackToTop, { passive: true });
+    backToTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
   var reviewsTrack = document.querySelector(".merchant-reviews__track");
   var reviewsViewport = document.querySelector(".merchant-reviews__viewport");
   var reviewsPrev = document.querySelector("[data-reviews-prev]");
@@ -31,6 +43,7 @@
     var perView = reviewsPerView();
     var maxIndex = Math.max(0, reviewCards.length - perView);
     if (reviewIndex > maxIndex) reviewIndex = maxIndex;
+    if (reviewIndex < 0) reviewIndex = 0;
     var cardWidth = reviewCards[0].getBoundingClientRect().width;
     var gap = parseFloat(window.getComputedStyle(reviewsTrack).columnGap || window.getComputedStyle(reviewsTrack).gap) || 0;
     reviewsTrack.style.transform = "translateX(" + (-reviewIndex * (cardWidth + gap)) + "px)";
@@ -44,9 +57,41 @@
       updateReviews();
     });
     reviewsNext.addEventListener("click", function () {
-      reviewIndex += 1;
+      var perView = reviewsPerView();
+      var maxIndex = Math.max(0, reviewCards.length - perView);
+      reviewIndex = Math.min(maxIndex, reviewIndex + 1);
       updateReviews();
     });
+
+    var drag = null;
+    reviewsViewport.addEventListener("pointerdown", function (event) {
+      if (event.pointerType === "mouse" && event.button !== 0) return;
+      if (event.target.closest("a, button")) return;
+      drag = { x: event.clientX, y: event.clientY, id: event.pointerId };
+      reviewsViewport.classList.add("is-dragging");
+      if (reviewsViewport.setPointerCapture) reviewsViewport.setPointerCapture(event.pointerId);
+    });
+
+    function endDrag(event) {
+      if (!drag || (event && event.pointerId !== drag.id)) return;
+      var dx = event.clientX - drag.x;
+      var dy = event.clientY - drag.y;
+      drag = null;
+      reviewsViewport.classList.remove("is-dragging");
+      if (Math.abs(dx) < 42 || Math.abs(dx) < Math.abs(dy)) return;
+      var perView = reviewsPerView();
+      var maxIndex = Math.max(0, reviewCards.length - perView);
+      if (dx < 0) reviewIndex = Math.min(maxIndex, reviewIndex + 1);
+      else reviewIndex = Math.max(0, reviewIndex - 1);
+      updateReviews();
+    }
+
+    reviewsViewport.addEventListener("pointerup", endDrag);
+    reviewsViewport.addEventListener("pointercancel", function () {
+      drag = null;
+      reviewsViewport.classList.remove("is-dragging");
+    });
+
     window.addEventListener("resize", updateReviews);
     updateReviews();
   }
