@@ -16,14 +16,14 @@
   var backToTop = document.querySelector(".back-to-top");
   if (backToTop) {
     function updateBackToTop() {
-      var hideNearFooter = false;
-      if (window.innerWidth <= 768) {
-        var footer = document.querySelector(".footer");
-        if (footer) {
-          hideNearFooter = footer.getBoundingClientRect().top < window.innerHeight - 12;
-        }
+      var hideOnMobile = window.innerWidth <= 768;
+      var hideNearContact = false;
+      var contact = document.getElementById("contact");
+      if (contact) {
+        var rect = contact.getBoundingClientRect();
+        hideNearContact = rect.top < window.innerHeight && rect.bottom > 0;
       }
-      backToTop.hidden = window.scrollY < 600 || hideNearFooter;
+      backToTop.hidden = hideOnMobile || hideNearContact || window.scrollY < 600;
     }
     updateBackToTop();
     window.addEventListener("scroll", updateBackToTop, { passive: true });
