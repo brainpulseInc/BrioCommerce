@@ -8,8 +8,8 @@
   --brio-rose: #fb7185;
   --brio-crimson: #e11d48;
   --brio-off: #f7f8fa;
-  --font-display: "Plus Jakarta Sans", Poppins, sans-serif;
-  --font-body: Inter, Roboto, sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-body: Inter, sans-serif;
 }
 
 html, body {
@@ -2348,7 +2348,7 @@ main[id] {
 }
 
 .banner__sub {
-  max-width: 38.5rem;
+  max-width: 42rem;
   margin: 1.7rem 0 0;
   color: rgba(255, 255, 255, 0.84);
   font-family: var(--font-body);
@@ -2916,12 +2916,18 @@ a.button.button--navy:focus {
 .contact-form__field textarea {
   width: 100%;
   padding: 0.82rem 0.9rem;
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.35);
   border-radius: 12px;
   background: #132044;
   color: #fff;
   font: inherit;
   font-size: 1rem;
+}
+
+.contact-form__field input::placeholder,
+.contact-form__field textarea::placeholder {
+  color: #9aa6bd;
+  opacity: 1;
 }
 
 .contact-form__field textarea {
@@ -3054,8 +3060,9 @@ a.button.button--navy:focus {
   caret-color: #0b1633;
 }
 
-.invest__confirm {
-  scroll-margin-top: 120px;
+.invest__confirm,
+.invest__error {
+  scroll-margin-top: 110px;
 }
 
 .invest__confirm[hidden],
@@ -3079,27 +3086,73 @@ a.button.button--navy:focus {
   min-height: 44px;
 }
 
-@media (hover: none) {
-  .portfolio-tile--business .portfolio-tile__rest {
-    opacity: 1;
-    transform: none;
+@media (hover: none), (pointer: coarse) {
+  .portfolio-tile:not(.portfolio-tile--business) .portfolio-tile__hint {
+    display: none;
   }
 
+  .portfolio-tile:not(.portfolio-tile--business) .portfolio-tile__cta {
+    display: block;
+  }
+
+  .portfolio-tile--business {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+    min-height: 224px;
+    padding: 1.05rem 0.9rem 0.95rem;
+  }
+
+  .portfolio-tile--business .portfolio-tile__rest,
   .portfolio-tile--business .portfolio-tile__reveal {
-    opacity: 0;
+    position: relative;
+    inset: auto;
+    display: flex;
+    opacity: 1;
     transform: none;
+    padding: 0;
+    pointer-events: none;
+  }
+
+  .portfolio-tile--business .portfolio-tile__hatch {
+    width: 52px;
+    height: 52px;
+    margin: 0 0 0.4rem;
+  }
+
+  .portfolio-tile--business .portfolio-tile__rest strong {
+    color: #64748b;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .portfolio-tile--business .portfolio-tile__desc {
+    max-width: 11.2rem;
+    margin-top: 0.45rem;
+    font-size: 0.86rem;
+  }
+
+  .portfolio-tile--business .portfolio-tile__cta {
+    display: none;
+  }
+
+  .portfolio-tile--business .portfolio-tile__hint {
+    position: static;
+    display: inline-flex;
+    margin-top: 0.4rem;
   }
 }
 
 @media (max-width: 40em) {
-  .portfolio-tile--business .portfolio-tile__rest {
+  .portfolio-tile--business .portfolio-tile__rest,
+  .portfolio-tile--business .portfolio-tile__reveal {
     display: flex;
     position: relative;
     inset: auto;
-  }
-
-  .portfolio-tile--business .portfolio-tile__reveal {
-    display: none;
   }
 
   .contact-form__grid {
@@ -3110,6 +3163,61 @@ a.button.button--navy:focus {
 @media (max-width: 768px) {
   .reassurance {
     padding-bottom: 104px;
+  }
+
+  .back-to-top {
+    left: auto;
+    right: 12px;
+    bottom: 16px;
+  }
+
+  main .container,
+  .footer .container {
+    padding-right: 4.5rem;
+  }
+}
+
+@media (max-width: 61.24em), (hover: none), (pointer: coarse) {
+  .banner__secondary,
+  .operate-cta,
+  .contact-form__reassure a,
+  .contact-form__fallback a,
+  .invest__mail,
+  a[href^="mailto:questions@briocommerce.com"],
+  .legal a[href="/privacy"] {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .banner__secondary {
+    padding: 0.55rem 0;
+  }
+}
+
+@media (max-width: 360px) {
+  .page-home:not(.page-portfolio) .banner {
+    padding-top: 1.25rem;
+    padding-bottom: 2.15rem;
+  }
+
+  .page-home:not(.page-portfolio) .banner__title {
+    font-size: 1.58rem;
+    line-height: 1.14;
+  }
+
+  .banner__sub {
+    margin-top: 1.1rem;
+    font-size: 0.96rem;
+    line-height: 1.45;
+  }
+
+  .banner__actions {
+    margin-top: 1.2rem;
+  }
+
+  .banner__proof {
+    margin-top: 0.95rem;
   }
 }
 
