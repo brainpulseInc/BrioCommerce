@@ -2392,8 +2392,10 @@ a.button.button--hero:focus {
 
 .portfolio-tile__hint {
   position: absolute;
-  top: 0.7rem;
+  top: auto;
   right: 0.75rem;
+  bottom: 0.7rem;
+  z-index: 3;
   color: #64748b;
   font-family: var(--font-display);
   font-size: 0.68rem;
@@ -2401,9 +2403,21 @@ a.button.button--hero:focus {
   letter-spacing: 0.01em;
 }
 
-.portfolio-tile--sold .portfolio-tile__hint {
-  top: auto;
-  bottom: 0.7rem;
+.portfolio-tile__reveal {
+  padding-bottom: 2.15rem;
+}
+
+@media (hover: hover) {
+  .portfolio-tile:hover .portfolio-tile__hint,
+  .portfolio-tile:focus-visible .portfolio-tile__hint {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 40em) {
+  .portfolio-tile__cta {
+    display: none;
+  }
 }
 
 .portfolio-tile__sold {
