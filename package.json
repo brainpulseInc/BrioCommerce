@@ -1,6 +1,9 @@
 {
   "name": "briocommerce",
   "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
   "devDependencies": {
     "wrangler": "4.176.2"
   }

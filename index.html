@@ -46,14 +46,13 @@
       <nav class="navigation" id="primary-navigation" aria-label="Primary">
         <ul class="navigation__list">
           <li class="navigation__item"><a class="navigation__anchor" href="#portfolio">Portfolio</a></li>
-          <li class="navigation__item"><a class="navigation__anchor" href="#how-we-operate">How we operate</a></li>
-          <li class="navigation__item"><a class="navigation__anchor" href="#how-were-different">How we're different</a></li>
+          <li class="navigation__item"><a class="navigation__anchor" href="#playbook">Playbook</a></li>
           <li class="navigation__item"><a class="navigation__anchor" href="#thesis">Thesis</a></li>
           <li class="navigation__item"><a class="navigation__anchor" href="/invest">Invest</a></li>
-          <li class="navigation__item navigation__item--contact"><a class="navigation__anchor navigation__anchor--contact" href="#contact">Get in touch</a></li>
+          <li class="navigation__item navigation__item--contact"><a class="navigation__anchor navigation__anchor--contact" href="#contact" data-focus-contact>Get in touch</a></li>
         </ul>
       </nav>
-      <a class="button button--header" href="#contact">Get in touch</a>
+      <a class="button button--header" href="#contact" data-focus-contact>Get in touch</a>
     </div>
   </header>
 
@@ -64,7 +63,7 @@
           <h1 class="banner__title">We buy proven Shopify SaaS businesses <br class="hero-break">and run them <span class="banner__accent">AI&#8209;native</span> — <br class="hero-break">shipping faster so <span class="banner__accent">merchants&nbsp;win</span>.</h1>
           <p class="banner__sub">Founder-friendly exits for profitable Shopify SaaS — full or partial buyouts, seamless handoff, and a direct reply within 24 hours.</p>
           <div class="banner__actions">
-            <a class="button button--hero" href="mailto:questions@briocommerce.com?subject=Confidential%20acquisition%20inquiry">Start a confidential conversation</a>
+            <a class="button button--hero" href="#contact" data-focus-contact>Start a confidential conversation</a>
             <a class="banner__secondary" href="#portfolio">See our portfolio</a>
           </div>
           <ul class="banner__proof">
@@ -72,6 +71,7 @@
             <li>23,000+ Shopify brands</li>
             <li>Canada-based</li>
             <li>Full or partial buyouts</li>
+            <li>Close in under 30 days</li>
             <li>Reply within 24 hours</li>
           </ul>
         </div>
@@ -204,14 +204,15 @@
       </div>
     </section>
 
-    <section class="operate" id="how-we-operate" aria-labelledby="operate-title">
+    <span id="how-we-operate" class="anchor-alias" aria-hidden="true"></span>
+    <section class="operate" id="playbook" aria-labelledby="operate-title">
       <div class="container">
         <div class="operate-bento">
           <article class="operate-cell operate-cell--title">
             <p class="operate-eyebrow">The Brio Playbook</p>
             <h2 class="operate-title" id="operate-title">Quiet software.<br>Relentless<br><span class="operate-title__accent">execution.</span></h2>
             <p class="operate-sub">How we run and compound<br>every product we acquire.</p>
-            <a class="operate-cta" href="#contact">Get in touch</a>
+            <a class="operate-cta" href="#contact" data-focus-contact>Get in touch</a>
           </article>
           <article class="operate-cell">
             <svg class="operate-diagram" viewBox="0 0 240 150" aria-hidden="true">
@@ -323,7 +324,7 @@
             </ol>
           </div>
           <div class="ai-native__copy">
-            <p class="ai-native__lead">We embed AI across the entire operating model — architecture, engineering, operations, support, and marketing — so every function compounds.</p>
+            <p class="ai-native__lead">AI built in from day one, so every product runs like a well-oiled machine.</p>
             <ul class="ai-native__points">
               <li>
                 <strong>Architecture &amp; engineering</strong>
@@ -355,7 +356,7 @@
           <article class="different__card different__card--plain">
             <h3 class="different__card-title">Traditional Buyers</h3>
             <ul class="different__list">
-              <li><span class="different__check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.2 6.4 11l6.1-6.4" fill="none" stroke="#0B1633" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Full or partial buyout</li>
+              <li><span class="different__neutral" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4.2 8h7.6" fill="none" stroke="#94A3B8" stroke-width="1.7" stroke-linecap="round"/></svg></span>Full or partial buyout</li>
               <li><span class="different__cross" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4.6 4.6 11.4 11.4M11.4 4.6 4.6 11.4" fill="none" stroke="#94A3B8" stroke-width="1.7" stroke-linecap="round"/></svg></span>Months of slow, drawn-out diligence</li>
               <li><span class="different__cross" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4.6 4.6 11.4 11.4M11.4 4.6 4.6 11.4" fill="none" stroke="#94A3B8" stroke-width="1.7" stroke-linecap="round"/></svg></span>Rigid lock-ups and complex earnouts</li>
               <li><span class="different__cross" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4.6 4.6 11.4 11.4M11.4 4.6 4.6 11.4" fill="none" stroke="#94A3B8" stroke-width="1.7" stroke-linecap="round"/></svg></span>Financial engineering over product craft</li>
@@ -381,7 +382,7 @@
     <section class="criteria" id="thesis">
       <div class="container">
         <h2 class="section-heading criteria__heading">Thesis</h2>
-        <p class="criteria__lead">We look for niche Shopify SaaS built with care — <br class="hero-break">focused products with real staying power and a defensible moat.</p>
+        <p class="criteria__lead">We look for niche Shopify SaaS built with care — <br class="hero-break">focused products with real staying power and a defensible moat. From first conversation to close in less than 30 days.</p>
         <div class="criteria__grid">
           <article class="criteria-card">
             <span class="criteria-card__icon" aria-hidden="true">
@@ -691,13 +692,83 @@
       </div>
     </section>
 
+    <section class="seller-faq" id="seller-faq" aria-labelledby="seller-faq-title">
+      <div class="container">
+        <h2 class="section-heading seller-faq__heading" id="seller-faq-title">Seller FAQ</h2>
+        <p class="seller-faq__lead">Straight answers for Shopify SaaS founders considering a confidential conversation.</p>
+        <div class="seller-faq__list">
+          <details class="seller-faq__item">
+            <summary>Will you sign an NDA before we share details?</summary>
+            <p>Yes. Every conversation starts confidentially, and we're happy to sign a mutual NDA before reviewing financials, store metrics, or code.</p>
+          </details>
+          <details class="seller-faq__item">
+            <summary>How long does due diligence and closing take?</summary>
+            <p>We move directly with our founding operators—no investment committees—and typically go from initial conversation to close in <strong>less than 30 days</strong>.</p>
+          </details>
+          <details class="seller-faq__item">
+            <summary>Do I have to stay on after close?</summary>
+            <p>No. Whether you want a clean handoff after a short transition or prefer to stay involved in an advisory capacity, we structure the transition around your goals and map the technical and merchant handoff from day one.</p>
+          </details>
+          <details class="seller-faq__item">
+            <summary>What if my codebase, docs, or support queue need cleanup?</summary>
+            <p>That's expected. We buy proven Shopify apps with real merchant demand—not spotless corporate codebases—and our AI-native engineering and support playbook is built to modernize legacy stacks without disrupting merchants.</p>
+          </details>
+          <details class="seller-faq__item">
+            <summary>How do you evaluate a Shopify app?</summary>
+            <p>We look for mission-critical Shopify workflows, durable recurring revenue, healthy merchant reviews, and room to compound through faster shipping and better App Store positioning. Share your app below and we'll give you a straightforward answer within 24 hours.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <section class="reassurance" id="contact">
       <div class="container">
         <div class="reassurance__copy">
           <h2 class="reassurance__title">Acquisitions &amp; partnerships</h2>
-          <p class="reassurance__description">Interested in discussing a Shopify SaaS acquisition or partnership? Direct to our founding operators — reply within 24 hours.</p>
+          <p class="reassurance__description">
+            <span>Interested in discussing a Shopify SaaS acquisition or partnership?</span>
+            <span>Direct to our founding operators — reply within 24 hours.</span>
+          </p>
         </div>
-        <a class="button button--contact" href="mailto:questions@briocommerce.com?subject=Confidential%20acquisition%20inquiry">Start a confidential conversation</a>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="contact-form__grid">
+            <div class="contact-form__field">
+              <label for="contact-name">Your name<span aria-hidden="true">*</span></label>
+              <input id="contact-name" name="name" type="text" required autocomplete="name" maxlength="120">
+              <p class="contact-form__error" id="contact-name-error" hidden></p>
+            </div>
+            <div class="contact-form__field">
+              <label for="contact-email">Work email<span aria-hidden="true">*</span></label>
+              <input id="contact-email" name="email" type="email" required autocomplete="email" maxlength="180">
+              <p class="contact-form__error" id="contact-email-error" hidden></p>
+            </div>
+            <div class="contact-form__field contact-form__field--full">
+              <label for="contact-app">Shopify app name or URL<span aria-hidden="true">*</span></label>
+              <input id="contact-app" name="appUrl" type="text" required autocomplete="url" maxlength="240">
+              <p class="contact-form__error" id="contact-app-error" hidden></p>
+            </div>
+            <div class="contact-form__field contact-form__field--full">
+              <label for="contact-message">Anything you'd like to share (optional)</label>
+              <textarea id="contact-message" name="message" rows="3" maxlength="4000" placeholder="Timeline, goals, or an NDA request"></textarea>
+            </div>
+          </div>
+          <div class="contact-form__honey" aria-hidden="true">
+            <label for="contact-website">Website</label>
+            <input id="contact-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="button button--contact contact-form__submit" type="submit">Start a confidential conversation</button>
+          <p class="contact-form__reassure">Direct to our founding operators · NDA on request · Reply within 24 hours · Or email <a href="mailto:questions@briocommerce.com">questions@briocommerce.com</a></p>
+          <div class="contact-form__status" id="contact-status" hidden>
+            <p class="contact-form__status-copy" id="contact-status-copy"></p>
+            <div class="contact-form__fallback" id="contact-fallback" hidden>
+              <pre class="contact-form__summary" id="contact-summary"></pre>
+              <div class="contact-form__fallback-actions">
+                <button class="contact-form__copy" id="contact-copy" type="button">Copy details</button>
+                <a href="mailto:questions@briocommerce.com">questions@briocommerce.com</a>
+              </div>
+            </div>
+          </div>
+        </form>
       </div>
     </section>
   </main>
@@ -722,11 +793,10 @@
           <ul class="footer__navigation-list">
             <li class="footer__navigation-item"><h3 class="footer__navigation-title">Company</h3></li>
             <li class="footer__navigation-item"><a class="footer__navigation-anchor" href="#portfolio">Portfolio</a></li>
-            <li class="footer__navigation-item"><a class="footer__navigation-anchor" href="#how-we-operate">How we operate</a></li>
-            <li class="footer__navigation-item"><a class="footer__navigation-anchor" href="#how-were-different">How we're different</a></li>
+            <li class="footer__navigation-item"><a class="footer__navigation-anchor" href="#playbook">Playbook</a></li>
             <li class="footer__navigation-item"><a class="footer__navigation-anchor" href="#thesis">Thesis</a></li>
             <li class="footer__navigation-item"><a class="footer__navigation-anchor" href="/invest">Invest</a></li>
-            <li class="footer__navigation-item"><a class="footer__navigation-anchor" href="#contact">Contact</a></li>
+            <li class="footer__navigation-item"><a class="footer__navigation-anchor" href="#contact" data-focus-contact>Contact</a></li>
           </ul>
         </nav>
       </div>
@@ -748,5 +818,6 @@
   </button>
   <script src="assets/js/index.ec084454.js"></script>
   <script src="assets/js/aggregator.js"></script>
+  <script src="assets/js/contact.js"></script>
 </body>
 </html>

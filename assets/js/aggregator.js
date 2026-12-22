@@ -16,10 +16,18 @@
   var backToTop = document.querySelector(".back-to-top");
   if (backToTop) {
     function updateBackToTop() {
-      backToTop.hidden = window.scrollY < 600;
+      var hideNearFooter = false;
+      if (window.innerWidth <= 768) {
+        var footer = document.querySelector(".footer");
+        if (footer) {
+          hideNearFooter = footer.getBoundingClientRect().top < window.innerHeight - 12;
+        }
+      }
+      backToTop.hidden = window.scrollY < 600 || hideNearFooter;
     }
     updateBackToTop();
     window.addEventListener("scroll", updateBackToTop, { passive: true });
+    window.addEventListener("resize", updateBackToTop);
     backToTop.addEventListener("click", function () {
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
