@@ -132,6 +132,10 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 
 .button--header,
 .page-home .button--header {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
   border-radius: 999px;
   padding: 0.78rem 1.15rem;
   background: #e2e8f0;
@@ -1335,6 +1339,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 .merchant-reviews__quote {
   margin: 0;
   color: #475569;
+  font-family: var(--font-body);
   font-size: 0.98rem;
   line-height: 1.65;
 }
@@ -1367,6 +1372,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   margin: 0;
   max-width: 46rem;
   color: #cbd5e1;
+  font-family: var(--font-body);
   font-size: 1.05rem;
   line-height: 1.7;
   text-wrap: pretty;
@@ -1390,6 +1396,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   background: #fff;
   border-top: 1px solid rgba(15, 23, 42, 0.06);
   padding-top: 2.5rem;
+  font-family: var(--font-body);
 }
 
 .footer__deco {
@@ -1399,7 +1406,8 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 .footer__note {
   margin: 0.75rem 0 0;
   max-width: none;
-  color: #64748b;
+  color: #4b5563;
+  font-family: var(--font-body);
   font-size: 0.8rem;
   line-height: 1.5;
 }
@@ -1783,7 +1791,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 }
 
 .portfolio-tile--business {
-  color: #cbd5e1;
+  color: #4b5563;
 }
 
 .portfolio-tile__hatch {
@@ -1791,7 +1799,7 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
   width: 76px;
   height: 76px;
   margin: 0 0 1rem;
-  color: #cbd5e1;
+  color: #4b5563;
 }
 
 .portfolio-tile--business strong {
@@ -2061,6 +2069,10 @@ h1, h2, h3, h4, .banner__title, .section-heading, .merchant-reviews__title, .rea
 
 .footer__navigation-anchor,
 .footer__navigation-legal-anchor {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.35rem 0;
   color: #64748b;
 }
 
@@ -2391,6 +2403,10 @@ a.button.button--hero:focus {
 }
 
 .banner__secondary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.55rem 0;
   color: #fff;
   font-weight: 600;
   text-decoration: none;
@@ -2440,9 +2456,9 @@ a.button.button--hero:focus {
   right: 0.75rem;
   bottom: 0.7rem;
   z-index: 3;
-  color: #64748b;
+  color: #4b5563;
   font-family: var(--font-display);
-  font-size: 0.68rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.01em;
 }
@@ -2631,12 +2647,6 @@ a.button.button--navy:focus {
 .invest__panel {
   max-width: 520px;
   margin: 0 auto;
-}
-
-.invest__logo {
-  width: 6.125rem;
-  height: auto;
-  margin: 0 0 1.35rem;
 }
 
 .invest h1 {
@@ -2950,7 +2960,7 @@ a.button.button--navy:focus {
 
 .contact-form__field input::placeholder,
 .contact-form__field textarea::placeholder {
-  color: #9aa6bd;
+  color: #a8b3c8;
   opacity: 1;
 }
 
@@ -3189,19 +3199,8 @@ a.button.button--navy:focus {
 }
 
 @media (max-width: 768px) {
-  .reassurance {
-    padding-bottom: 104px;
-  }
-
   .back-to-top {
-    left: auto;
-    right: 12px;
-    bottom: 16px;
-  }
-
-  main .container,
-  .footer .container {
-    padding-right: 4.5rem;
+    display: none;
   }
 }
 
@@ -3252,14 +3251,6 @@ a.button.button--navy:focus {
 @media (max-width: 61.24em) {
   .seller-faq {
     padding: 64px 0;
-  }
-
-  .footer__navigation-anchor,
-  .footer__navigation-legal-anchor {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    padding: 0.35rem 0;
   }
 }
 

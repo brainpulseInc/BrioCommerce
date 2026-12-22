@@ -94,7 +94,7 @@
     form.hidden = false;
     if (confirmHeading) confirmHeading.textContent = "We couldn't send your inquiry";
     if (confirmCopy) {
-      confirmCopy.textContent = "Your details are still in the form. Copy them or email questions@briocommerce.com so nothing is lost.";
+      confirmCopy.textContent = "Your details are saved above—you can copy them below or retry.";
     }
     if (summary) {
       summary.hidden = false;
