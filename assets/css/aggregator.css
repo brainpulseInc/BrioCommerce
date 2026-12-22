@@ -2401,6 +2401,31 @@ a.button.button--hero:focus {
   letter-spacing: 0.01em;
 }
 
+.portfolio-tile--sold .portfolio-tile__hint {
+  top: auto;
+  bottom: 0.7rem;
+}
+
+.portfolio-tile__sold {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  z-index: 3;
+  margin: 0;
+  padding: 0.2rem 0.48rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #475569;
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+
 .back-to-top {
   position: fixed;
   left: 20px;
@@ -2532,4 +2557,155 @@ a.button.button--navy:focus {
     min-height: 0;
     padding-top: 2.25rem;
   }
+}
+
+.invest {
+  padding: 4.25rem 0 5.5rem;
+  background: #fff;
+}
+
+.invest__panel {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.invest__logo {
+  width: 6.125rem;
+  height: auto;
+  margin: 0 0 1.35rem;
+}
+
+.invest h1 {
+  margin: 0 0 0.55rem;
+  color: #0f172a;
+  font-size: clamp(2.15rem, 4vw, 2.85rem);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.invest__intro {
+  margin: 0 0 1.7rem;
+  color: #475569;
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+.invest__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+  margin: 0 0 1rem;
+}
+
+.invest__field label {
+  color: #0f172a;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.invest__field input,
+.invest__field select,
+.invest__field textarea {
+  width: 100%;
+  padding: 0.82rem 0.9rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #fff;
+  color: #0f172a;
+  font: inherit;
+  font-size: 1rem;
+}
+
+.invest__field textarea {
+  min-height: 8.5rem;
+  resize: vertical;
+}
+
+.invest__field input:focus,
+.invest__field select:focus,
+.invest__field textarea:focus {
+  outline: 2px solid #0f172a;
+  outline-offset: 1px;
+  border-color: #0f172a;
+}
+
+.invest__note {
+  margin: 0.15rem 0 0.8rem;
+  color: #64748b;
+  font-size: 0.82rem;
+  text-align: right;
+}
+
+.invest__submit {
+  width: 100%;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.95rem 1.2rem;
+  background: #0f172a;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.invest__submit:hover,
+.invest__submit:focus-visible {
+  background: #e11d48;
+}
+
+.invest__confirm h2 {
+  margin: 0 0 0.45rem;
+  color: #0f172a;
+  font-size: 1.55rem;
+  letter-spacing: -0.03em;
+}
+
+.invest__confirm p {
+  margin: 0 0 1rem;
+  color: #475569;
+  line-height: 1.55;
+}
+
+.invest__summary {
+  margin: 0;
+  padding: 1rem 1.05rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+  color: #334155;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
+
+.invest__confirm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem 1rem;
+  margin-top: 1rem;
+}
+
+.invest__copy {
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  padding: 0.7rem 1rem;
+  background: #f1f5f9;
+  color: #475569;
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.invest__copy:hover,
+.invest__copy:focus-visible {
+  border-color: #0f172a;
+  color: #0f172a;
+}
+
+.invest__mail {
+  color: #0f172a;
+  font-weight: 600;
 }
